@@ -1,0 +1,2 @@
+const reveals=[...document.querySelectorAll('.reveal')];const io=new IntersectionObserver((entries)=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});reveals.forEach(el=>io.observe(el));
+document.querySelectorAll('.feature-item').forEach(item=>item.addEventListener('mouseenter',()=>{document.querySelectorAll('.feature-item').forEach(x=>x.classList.remove('active'));item.classList.add('active')}));
