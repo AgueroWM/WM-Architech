@@ -1,0 +1,4 @@
+C:\Users\doccr\Desktop\projet code\WM architect\work\maison\bake_export.py:125: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  scene.compositing_node_group = ng
+C:\Users\doccr\Desktop\projet code\WM architect\work\maison\bake_export.py:142: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  scene.compositing_node_group = None

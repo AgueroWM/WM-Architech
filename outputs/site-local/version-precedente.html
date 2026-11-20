@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071522" />
+  <meta name="description" content="Sites web 3D pour architectes et designers d’intérieur. Transformez vos projets en expériences interactives, directement dans le navigateur." />
+  <title>Vos espaces, autrement — Expériences web 3D</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+  <link rel="stylesheet" href="/src/style.css" />
+  <link rel="stylesheet" href="/src/refinements.css" />
+  <link rel="stylesheet" href="/src/maison.css" />
+  <link rel="stylesheet" href="/src/parcours.css" />
+
+</head>
+<body>
+  <a class="skip" href="#approche">Passer la scène interactive</a>
+  <header class="header">
+    <a class="identity" href="#experience" aria-label="Revenir au début"><svg width="27" height="31" viewBox="0 0 27 31" fill="none" aria-hidden="true"><path d="M2 7 13.5 1 25 7v17l-11.5 6L2 24V7Z M2 7l11.5 6L25 7M13.5 13v17M7.5 4v17l12 6M19.5 4v17l-12 6" stroke="currentColor" stroke-width=".75"/></svg><span>espaces<span class="identity-dot">.</span></span><small>Architecture<br>digitale</small></a>
+    <nav aria-label="Navigation principale"><a href="#experience">La maison</a><button data-jump="2">La visite</button><a href="#approche">Le studio</a><button class="contact-link" data-contact>Votre projet <span>↗</span></button></nav>
+  </header>
+  <main>
+    <section class="journey" id="experience" aria-label="Une expérience web 3D en cinq points de vue">
+      <div class="viewport">
+        <div class="stage" id="stage" role="region" aria-label="Maison patio sur le lac. Défilez pour suivre la visite."></div>
+        <div class="vignette"></div><div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="topline"><span>Maison patio</span><span>Étude résidentielle</span></div>
+        <div class="hero-copy" aria-live="polite" aria-atomic="true">
+          <p class="eyebrow"><span id="chapter-number">01</span><i></i><span id="chapter-label">La première impression</span></p>
+          <h1 id="chapter-title">Faites visiter<br><em>votre projet.</em></h1>
+          <p class="lede" id="chapter-description">Des sites 3D pour les architectes et les promoteurs. Donnez à vos clients les clés du lieu avant le premier chantier.</p>
+          <div class="hero-actions"><button class="pill" id="discover">Entrer dans l’expérience <span>↘</span></button><button class="small-link" data-contact>Parlons de votre projet <span>↗</span></button></div>
+        </div>
+        <aside class="view-selector" aria-label="Parcours de la maison"><button class="active" data-view="0" aria-current="step">Façade</button><button data-view="1">Seuil</button><button data-view="2">Visite 360°</button><button data-view="3">Plan</button><button data-view="4">Maquette</button></aside>
+        <div class="project-caption"><p>Étude immersive / 001</p><span id="view-caption">Maison patio · Une étude sur l’eau</span><button id="inspect" aria-pressed="false">Révéler la structure <span>⌖</span></button><small id="hover-hint">Survolez le bâtiment pour explorer ses lignes.</small></div>
+        <div class="bottom-bar"><button class="scroll-cue" id="next"><span class="mouse-icon"></span><span>Défiler pour changer de perspective</span><b>↓</b></button><div class="bottom-right"><button id="motion" aria-pressed="false">Animations <span>ON</span></button><button id="sound" aria-pressed="false" aria-label="Activer l’ambiance sonore"><i class="sound-bars"><b></b><b></b><b></b><b></b></i><span>Son désactivé</span></button></div></div>
+        <div class="experience-controls"><label class="light-control">Intensité lumineuse <input id="daylight" aria-label="Ajuster l’ambiance lumineuse" type="range" min="0" max="100" value="24"><output id="daylight-label">76 %</output></label><button id="explore" aria-pressed="false">Explorer librement ↗</button></div>
+        <div class="assembly-controls" hidden><label for="assembly">Construction <output id="build-state">Le tracé</output></label><input id="assembly" type="range" min="0" max="100" value="0"><div class="build-stops"><button data-build="0">Plan</button><button data-build=".65">Volume</button><button data-build="1">Maison</button></div><button id="roof-toggle" aria-pressed="false">Soulever le toit ↑</button></div>
+        <div class="inside-views" aria-label="Visiter la maison"><div class="stations"><button data-station="patio" aria-pressed="true">Le patio</button><button data-station="sejour" aria-pressed="false">Le séjour</button></div><small id="station-note">Glissez pour regarder</small><button id="material-detail" aria-expanded="false" aria-controls="material-note">Le détail de l’architecte <span>＋</span></button><p id="material-note" hidden>Le travertin se prolonge sous la baie. Son seuil encastré laisse le regard passer du séjour au patio.</p></div>
+<div class="portal-fade" aria-hidden="true"></div>
+<button id="station-step" hidden>Entrer dans le séjour</button>
+<div class="point-detail" hidden><button aria-label="Fermer le détail">×</button><h3></h3><p></p></div>
+<div class="scene-points"><button data-point="0">Le patio <span>+</span></button><button data-point="1">La galerie <span>+</span></button></div>
+<div class="inspect-cursor" id="inspect-cursor" aria-hidden="true"><i></i><span>Structure</span></div>
+        <div class="loader" id="loader" role="status"><div><i id="load-progress"></i></div><small id="load-status">Ouverture de la maison…</small></div>
+        <div class="scene-error" id="scene-error" hidden><p>La scène 3D n’a pas pu démarrer.</p><button onclick="location.reload()">Réessayer ↗</button><a href="#approche">Découvrir notre approche ↓</a></div>
+      </div>
+    </section>
+    <section class="approach" id="approche">
+      <div class="section-meta"><span>Le studio</span><span>Architecture et visualisation</span></div>
+      <div class="approach-layout"><figure class="offer-photo"><img src="/assets/maison/sejour-vers-patio.jpg" alt="La baie en chêne depuis le séjour" loading="lazy"><figcaption>Maison patio · Du séjour à la galerie</figcaption></figure><div class="approach-copy"><h2>Qu’aimeriez-vous<br><em>faire visiter ?</em></h2><details open><summary>Mon projet</summary><p>À partir de vos plans ou de votre maquette, nous modélisons les volumes, réalisons les vues extérieures et intérieures et créons la visite sur votre site. Votre client peut retrouver sur le plan la pièce qu’il vient de découvrir.</p></details><details><summary>Mon atelier</summary><p>Un portfolio à parcourir projet par projet. Un film architectural raconte votre démarche. Des détails interactifs montrent vos choix de matières, de lumière et de mise en œuvre.</p></details><details><summary>Mon programme immobilier</summary><p>Du plan masse à l’intérieur d’un lot, vos acquéreurs découvrent les orientations et les typologies. Les panoramas sont rendus depuis la maquette ou réalisés à partir de photographies 360° pour un bien livré.</p></details><button class="offer-contact" data-contact>Discuter de mon projet ↗</button></div></div>
+    </section>
+    <section class="invitation"><p class="eyebrow">Architectes · Designers d’intérieur · Concepteurs</p><h2>Et si votre prochain projet<br>commençait par <em>une visite ?</em></h2><button class="pill" data-contact>Imaginons votre expérience <span>↗</span></button><a href="#experience" class="back-top">Revoir l’expérience ↑</a></section>
+  </main>
+  <footer><span>espaces.</span><p>Des espaces conçus. Des expériences vécues.</p><small>Étude de direction créative · 2026</small></footer>
+  <dialog id="contact-dialog" aria-labelledby="contact-title"><button class="dialog-close" aria-label="Fermer">×</button><p class="eyebrow">Le début d’une conversation</p><h2 id="contact-title">Parlons de<br><em>votre espace.</em></h2><p>Pour imaginer votre expérience, commençons par votre activité et un projet que vous aimeriez mettre en lumière.</p><form id="brief-form"><label>Votre activité<select name="activity"><option>Cabinet d’architecture</option><option>Design d’intérieur</option><option>Construction et promotion</option><option>Autre activité</option></select></label><label>Le projet que vous imaginez<textarea name="project" rows="3" required placeholder="Un nouveau site, un portfolio immersif, un projet à explorer…"></textarea></label><button class="pill" type="submit">Préparer mon brief <span>↗</span></button><small>Votre brief sera téléchargé sur votre appareil. Aucun envoi automatique.</small></form></dialog>
+  <script type="module" src="/src/experience-maison.js"></script>
+</body>
+</html>

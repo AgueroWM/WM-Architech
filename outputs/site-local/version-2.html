@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#e9e2d6" />
+  <meta name="description" content="Visualisation architecturale, modélisation 3D, visites virtuelles et sites immersifs pour architectes, ateliers et promoteurs." />
+  <title>espaces. — version 2 (archive)</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+</head>
+<body class="is-intro">
+  <a class="skip-link" href="#visite">Aller à la visite</a>
+
+  <header class="hdr" id="hdr">
+    <a class="brand" href="#top" aria-label="espaces., retour au début"><span>espaces</span><i>.</i><small>Architecture<br>& expérience 3D</small></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#film" data-nav="film">Extérieur</a>
+      <a href="#plan-ancre" data-nav="plan">Plan</a>
+      <a href="#visite" data-nav="visite">Visite</a>
+      <a href="#matiere" data-nav="matiere">Matière</a>
+      <a href="#lumiere" data-nav="lumiere">Lumière</a>
+      <a href="#pour-qui" data-nav="pour-qui">Pour qui</a>
+      <a href="#services" data-nav="services">Services</a>
+    </nav>
+    <a class="hdr-cta" href="#contact">Votre projet <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <!-- Scène 3D persistante : ouverture, extérieur, plan qui se construit -->
+  <div class="stage" id="stage" aria-hidden="true">
+    <canvas id="scene"></canvas>
+    <div class="stage-shade"></div>
+    <div class="plan-labels" id="plan-labels"></div>
+  </div>
+
+  <!-- Ouverture : le plan se dessine dans les nuages pendant le chargement -->
+  <div class="intro" id="intro" role="status" aria-live="polite">
+    <div class="intro-top"><span>Maison patio</span><span>Projet de démonstration</span></div>
+    <p class="intro-line" id="intro-line"><span>Tout commence</span> <span>par un trait.</span></p>
+    <div class="intro-bottom">
+      <div class="intro-progress"><i id="intro-bar"></i></div>
+      <span id="intro-status">Le plan se dessine… <b id="intro-pct">0</b> %</span>
+      <button class="intro-skip" id="intro-skip" type="button">Passer l’introduction</button>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- 1 · 2  Le film : extérieur puis plan qui se construit -->
+    <section class="film" id="film" aria-label="La maison, de l’extérieur au plan">
+      <div class="film-layer">
+        <article class="beat beat-hero" data-beat="hero">
+          <p class="eyebrow">Visualisation architecturale & expériences 3D</p>
+          <h1>Vos projets,<br><em>visités avant d’exister.</em></h1>
+          <p class="lede">Nous transformons vos plans en images, films et visites interactives d’un réalisme photographique, pour convaincre vos clients, vos jurys et vos acquéreurs.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="#film" data-scroll-to="0.2">Commencer la visite <span aria-hidden="true">↓</span></a>
+            <a class="link-light" href="#contact">Parlons de votre projet ↗</a>
+          </div>
+          <p class="credit">Maison patio · projet de démonstration conçu et modélisé par le studio</p>
+        </article>
+
+        <article class="beat beat-card" data-beat="facade">
+          <p class="num">01 — Visualisation extérieure</p>
+          <h2>L’architecture,<br><em>dans sa vraie lumière.</em></h2>
+          <p>Implantation, orientation, matières : chaque vue est calculée avec la lumière du site, à l’heure qui sert le mieux votre projet.</p>
+          <ul class="chips"><li>Perspectives 4K</li><li>Vues aériennes</li><li>Insertion paysagère</li></ul>
+        </article>
+
+        <article class="beat beat-card beat-right" data-beat="patio">
+          <p class="num">Le geste du projet</p>
+          <h2>Ce qui rend<br><em>votre plan unique.</em></h2>
+          <p>Un patio, une galerie, un olivier. Nous cadrons l’idée forte de votre conception et la rendons évidente pour ceux qui ne lisent pas les plans.</p>
+        </article>
+
+        <article class="beat beat-plan" data-beat="plan" id="plan-ancre">
+          <p class="num">02 — Modélisation 3D architecturale</p>
+          <h2>Du plan au volume,<br><em>sans approximation.</em></h2>
+          <p>Nous partons de vos fichiers (DWG, PDF, Revit, ArchiCAD, SketchUp ou simples croquis) pour bâtir une maquette exacte, pièce par pièce.</p>
+          <ol class="steps" id="steps">
+            <li data-step="0"><b>01</b> Le tracé</li>
+            <li data-step="1"><b>02</b> Les volumes</li>
+            <li data-step="2"><b>03</b> Les ouvertures</li>
+            <li data-step="3"><b>04</b> L’aménagement</li>
+            <li data-step="4"><b>05</b> La toiture</li>
+            <li data-step="5"><b>06</b> Matière et lumière</li>
+          </ol>
+          <dl class="facts">
+            <div><dt>Surface habitable</dt><dd><span data-count="140">0</span> m²</dd></div>
+            <div><dt>Patio</dt><dd><span data-count="90">0</span> m²</dd></div>
+            <div><dt>Objets modélisés</dt><dd><span data-count="146">0</span></dd></div>
+          </dl>
+        </article>
+
+        <article class="beat beat-card" data-beat="lumiere">
+          <p class="num">Étape 06 — Matière et lumière</p>
+          <h2>La maquette<br><em>devient image.</em></h2>
+          <p>Matériaux scannés, soleil du site, ombres et lumière réfléchie : tout est calculé à l’avance, pour que la visite reste fluide sur n’importe quel écran.</p>
+        </article>
+
+        <article class="beat beat-card beat-right" data-beat="maquette">
+          <p class="num">Une seule maquette</p>
+          <h2>Images, film, visite :<br><em>tout part d’elle.</em></h2>
+          <p>Le même modèle sert à chaque livrable. Si le projet évolue, nous le mettons à jour et toutes les vues suivent.</p>
+          <a class="btn btn-light" href="#visite">Entrer dans la maison <span aria-hidden="true">↓</span></a>
+        </article>
+
+        <div class="film-progress" aria-hidden="true"><i id="film-bar"></i></div>
+        <div class="scroll-hint" id="scroll-hint" aria-hidden="true"><span>Faites défiler</span><i></i></div>
+      </div>
+    </section>
+
+    <!-- 3 · Visite intérieure en panoramas -->
+    <section class="visite" id="visite" aria-label="Visite intérieure à 360 degrés">
+      <div class="visite-sticky">
+        <canvas id="pano" aria-label="Panorama à 360 degrés, faites glisser pour regarder"></canvas>
+        <div class="pano-fade" id="pano-fade"></div>
+        <div class="visite-copy">
+          <p class="num">03 — Panoramas & visite virtuelle</p>
+          <h2>Entrez.<br><em>Regardez autour de vous.</em></h2>
+          <p>Glissez pour regarder, touchez un repère pour avancer. Chaque point de vue est un rendu photoréaliste à 360°, fluide sur ordinateur comme sur téléphone.</p>
+        </div>
+        <div class="pano-hotspots" id="pano-hotspots"></div>
+        <div class="visite-bar">
+          <div class="stations" id="stations" role="tablist" aria-label="Pièces"></div>
+          <figure class="minimap" id="minimap" aria-label="Position sur le plan"></figure>
+        </div>
+        <p class="pano-hint" id="pano-hint"><span class="drag-icon" aria-hidden="true"></span>Glissez pour regarder</p>
+        <p class="pano-room" id="pano-room" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 4 · La matière -->
+    <section class="matiere paper" id="matiere">
+      <header class="sec-head">
+        <p class="num">04 — La matière</p>
+        <h2>Le détail qui fait<br><em>la différence.</em></h2>
+        <p>Pierre de taille, travertin, chêne, lin : des matériaux issus de scans photographiques, calibrés et éclairés comme sur chantier. Déplacez la souris : la lumière rasante révèle le grain.</p>
+      </header>
+      <div class="swatches" id="swatches">
+        <canvas id="swatch-canvas" aria-hidden="true"></canvas>
+        <figure data-swatch="pierre"><figcaption><b>Pierre de taille</b><span>Façades d’angle · joints vifs</span></figcaption></figure>
+        <figure data-swatch="travertin"><figcaption><b>Travertin</b><span>Sol continu, dedans et dehors</span></figcaption></figure>
+        <figure data-swatch="chene"><figcaption><b>Chêne</b><span>Menuiseries, sous-face, mobilier</span></figcaption></figure>
+        <figure data-swatch="lin"><figcaption><b>Lin</b><span>Voilages et assises</span></figcaption></figure>
+      </div>
+      <div class="compare" id="compare">
+        <div class="compare-head">
+          <h3>Maquette blanche <span>→</span> rendu final</h3>
+          <p>Le même point de vue, avant et après le travail de matière et de lumière. Faites glisser.</p>
+        </div>
+        <div class="compare-frame" id="compare-frame">
+          <img src="/assets/matiere/rendu.jpg" alt="Séjour vers le patio, rendu final" loading="lazy" width="1920" height="1080" />
+          <div class="compare-top" id="compare-top"><img src="/assets/matiere/blanc.jpg" alt="Séjour vers le patio, maquette blanche" loading="lazy" width="1920" height="1080" /></div>
+          <button class="compare-handle" id="compare-handle" type="button" role="slider" aria-label="Comparer maquette blanche et rendu final" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><i></i></button>
+          <span class="tag tag-l">Maquette blanche</span><span class="tag tag-r">Rendu final</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · La lumière / vos points forts -->
+    <section class="lumiere" id="lumiere">
+      <div class="lumiere-track" id="lumiere-track">
+      <div class="lumiere-sticky">
+        <canvas id="soleil" aria-label="Course du soleil dans le patio, de 8 h à 20 h"></canvas>
+        <div class="lumiere-copy">
+          <p class="num">05 — Vos points forts</p>
+          <h2>Montrez ce que<br><em>vos plans ne disent pas.</em></h2>
+          <p>La course du soleil dans le patio, heure par heure. Ce que vous avez pensé — l’orientation, les ombres, la lumière du soir sur la pierre — devient visible pour tous.</p>
+        </div>
+        <div class="clock" aria-live="off"><span id="clock-h">8 h 00</span><div class="clock-track"><i id="clock-sun"></i></div><small>Défilez pour faire avancer la journée</small></div>
+      </div>
+      </div>
+      <div class="forts paper">
+        <article><h3>Lumière & orientation</h3><p>Une étude d’ensoleillement lisible par tous : où se pose le soleil, à quelle heure, en quelle saison.</p></article>
+        <article><h3>Dedans, dehors</h3><p>Les continuités de sol, les cadrages, les seuils. Les intentions spatiales se vivent au lieu de s’expliquer.</p></article>
+        <article><h3>Variantes</h3><p>Pierre ou enduit, chêne clair ou foncé : comparez des options sur la même vue, avant de décider.</p></article>
+      </div>
+    </section>
+
+    <!-- 6 · Pour qui -->
+    <section class="pourqui paper" id="pour-qui">
+      <header class="sec-head">
+        <p class="num">06 — Pour qui</p>
+        <h2>Un projet. Un atelier.<br><em>Un programme.</em></h2>
+        <p>Nous nous occupons de la 3D, de l’architecture et de l’expérience. Vous choisissez ce que vous voulez montrer.</p>
+      </header>
+      <div class="cases">
+        <article class="case">
+          <figure class="case-visual"><img src="/assets/matiere/projet.jpg" alt="La maison patio vue de la rue" loading="lazy" /></figure>
+          <p class="case-k">Architectes · maîtres d’ouvrage</p>
+          <h3>Présenter un projet</h3>
+          <p>Concours, permis, rendez-vous client : des images et une visite qui font comprendre le projet en quelques minutes.</p>
+          <ul><li>Perspectives intérieures et extérieures</li><li>Film de présentation</li><li>Visite 360° et page dédiée</li></ul>
+        </article>
+        <article class="case">
+          <figure class="case-visual case-atelier" aria-label="Exemple d’index de projets d’un atelier">
+            <div class="atelier-grid">
+              <div class="atelier-item is-real"><img src="/assets/matiere/aerien.jpg" alt="" loading="lazy" /><span>Maison patio</span></div>
+              <div class="atelier-item"><span>Votre projet</span></div>
+              <div class="atelier-item"><span>Votre projet</span></div>
+              <div class="atelier-item"><span>Votre projet</span></div>
+            </div>
+          </figure>
+          <p class="case-k">Ateliers · agences</p>
+          <h3>Présenter votre atelier</h3>
+          <p>Un site où vos réalisations se visitent. Chaque projet devient une expérience et votre démarche devient lisible.</p>
+          <ul><li>Site 3D sur mesure</li><li>Portfolio interactif</li><li>Films et détails de conception</li></ul>
+        </article>
+        <article class="case">
+          <figure class="case-visual case-programme" id="programme" aria-label="Exemple de plan masse interactif"></figure>
+          <p class="case-k">Promoteurs · commercialisateurs</p>
+          <h3>Commercialiser un programme</h3>
+          <p>Du plan masse au logement : vos acquéreurs choisissent un lot, découvrent son orientation, ses vues, puis le visitent.</p>
+          <ul><li>Plan masse interactif</li><li>Fiches lots et typologies</li><li>Visites des logements témoins</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7 · Services en détail -->
+    <section class="services paper" id="services">
+      <header class="sec-head">
+        <p class="num">07 — Ce que nous faisons</p>
+        <h2>Six savoir-faire,<br><em>une seule maquette.</em></h2>
+      </header>
+      <ol class="svc-list">
+        <li><details><summary><b>01</b><span>Visualisation extérieure</span><i>Exterior visualization</i></summary><p>Images photoréalistes du bâtiment dans son site : perspectives à hauteur d’œil, vues aériennes, insertions dans une photographie existante, ambiances de jour et de soir.</p></details></li>
+        <li><details><summary><b>02</b><span>Visualisation intérieure</span><i>Interior visualization</i></summary><p>Ambiances, matériaux, mobilier et lumière, pièce par pièce. Idéal pour valider un aménagement ou présenter un logement témoin.</p></details></li>
+        <li><details><summary><b>03</b><span>Modélisation 3D architecturale</span><i>3D architectural modeling</i></summary><p>Une maquette exacte construite depuis vos plans, organisée pièce par pièce et objet par objet. Elle reste la référence de toutes les images, films et visites.</p></details></li>
+        <li><details><summary><b>04</b><span>Animation architecturale</span><i>Architectural animation</i></summary><p>Films de présentation, survols, parcours caméra et séquences courtes pour les réseaux, tirés de la même maquette.</p></details></li>
+        <li><details><summary><b>05</b><span>Panoramas & visite virtuelle</span><i>Panorama & virtual tour</i></summary><p>Des points de vue à 360° reliés entre eux, avec plan de repérage. Consultables sur téléphone et intégrables à votre site.</p></details></li>
+        <li><details><summary><b>06</b><span>Sites & expériences 3D</span><i>Immersive websites</i></summary><p>Une expérience comme celle-ci, à votre nom : pour un projet, pour votre atelier ou pour un programme immobilier.</p></details></li>
+      </ol>
+
+      <div class="method">
+        <h3>La méthode</h3>
+        <ol>
+          <li><b>Brief & fichiers</b><span>Plans, coupes, références, intentions de matières.</span></li>
+          <li><b>Maquette 3D</b><span>Vous validez les volumes et les cadrages.</span></li>
+          <li><b>Matière & lumière</b><span>Vous validez les ambiances sur des vues d’étude.</span></li>
+          <li><b>Production</b><span>Images, film, panoramas, expérience web.</span></li>
+          <li><b>Livraison</b><span>Fichiers haute définition et mise en ligne.</span></li>
+        </ol>
+      </div>
+
+      <div class="formats">
+        <h3>Fichiers acceptés</h3>
+        <p>DWG · DXF · PDF · IFC · Revit · ArchiCAD · SketchUp · Rhino · 3ds Max · croquis et photographies</p>
+      </div>
+
+      <div class="faq">
+        <h3>Questions fréquentes</h3>
+        <details><summary>Faut-il une maquette 3D existante ?</summary><p>Non. Des plans et des coupes suffisent. Si une maquette existe, nous la reprenons pour gagner du temps.</p></details>
+        <details><summary>Que se passe-t-il si le projet évolue ?</summary><p>La maquette est mise à jour et les vues sont recalculées. Les images, le film et la visite restent cohérents entre eux.</p></details>
+        <details><summary>La visite fonctionne-t-elle sur téléphone ?</summary><p>Oui. Les panoramas sont précalculés : le téléphone affiche une image, il ne calcule pas la lumière. C’est ce qui garde la visite fluide.</p></details>
+        <details><summary>Combien pèse une expérience comme celle-ci ?</summary><p>La maison de cette page, avec sa lumière, pèse environ 5 Mo. Les panoramas se chargent pièce par pièce, au moment où vous y entrez.</p></details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <p class="num">Votre projet</p>
+        <h2>Et si votre prochain projet<br><em>commençait par une visite ?</em></h2>
+        <form class="brief" id="brief">
+          <fieldset>
+            <legend>Je souhaite présenter</legend>
+            <label><input type="radio" name="objet" value="Un projet" checked><span>Un projet</span></label>
+            <label><input type="radio" name="objet" value="Mon atelier"><span>Mon atelier</span></label>
+            <label><input type="radio" name="objet" value="Un programme immobilier"><span>Un programme immobilier</span></label>
+          </fieldset>
+          <label class="field">Votre activité
+            <select name="activite"><option>Cabinet d’architecture</option><option>Architecte d’intérieur</option><option>Promotion immobilière</option><option>Autre</option></select>
+          </label>
+          <label class="field">Le projet en quelques mots
+            <textarea name="projet" rows="3" required placeholder="Maison individuelle en cours de permis, présentation client en mars…"></textarea>
+          </label>
+          <button class="btn btn-dark" type="submit">Préparer mon brief <span aria-hidden="true">↗</span></button>
+          <small>Le brief est enregistré sur votre appareil, aucun envoi automatique.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <span class="brand"><span>espaces</span><i>.</i></span>
+    <p>Maison patio : projet de démonstration conçu et modélisé par le studio. Textures, objets et ciel photographiques : Poly Haven (CC0).</p>
+    <a href="/version-precedente.html">Version précédente</a>
+  </footer>
+
+  <script type="module" src="/src/v2/main.js"></script>
+</body>
+</html>

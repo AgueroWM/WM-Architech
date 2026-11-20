@@ -1,0 +1,41 @@
+.threshold-study {
+  background: #232621;
+  color: #f1eee4;
+  padding: clamp(48px, 7vw, 110px) 5vw;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(0, 2.45fr);
+  align-items: center;
+  gap: 5vw;
+  scroll-margin-top: 76px;
+}
+.threshold-copy h2 {
+  font: normal clamp(34px, 3.6vw, 68px)/1.04 Georgia, serif;
+  letter-spacing: -.045em;
+  margin: 22px 0;
+}
+.threshold-copy p {
+  max-width: 34ch;
+  color: #dedcd2;
+  font: 15px/1.65 Arial, sans-serif;
+}
+.threshold-copy p:first-child, .threshold-study figcaption {
+  font: 12px/1.5 'Courier New', monospace;
+  color: #c8c6b8;
+}
+.threshold-copy a {
+  display: inline-block;
+  padding: 12px 0 7px;
+  margin-top: 14px;
+  border-bottom: 1px solid #aaa99a;
+  color: inherit;
+}
+.threshold-study figure { margin: 0; }
+.threshold-study img { width: 100%; height: auto; display: block; }
+.threshold-study figcaption {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding-top: 10px;
+}
+@media (max-width: 760px) {
+  .threshold-study { grid-template-columns: 1fr; gap: 28px; }
+}

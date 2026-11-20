@@ -1,0 +1,18 @@
+.header{position:fixed;background:linear-gradient(180deg,#07152270,transparent)}
+.header.scrolled{background:#071522;border-bottom:1px solid #7392a327}
+.hero-copy h1 em{white-space:normal}
+@media(min-width:701px){.hero-copy{top:auto;bottom:115px}}
+@media(max-width:700px){
+  .identity small{font-size:7px}
+  .topline{font-size:8px;letter-spacing:.5px}
+  .view-selector{width:125px;top:140px;padding:0;display:flex;flex-wrap:wrap;justify-content:space-between}
+  .view-selector>p{font-size:7px;width:100%;margin-bottom:12px}
+  .view-selector>button{font-size:0;letter-spacing:0;padding:8px 0;width:20px;justify-content:center}
+  .view-selector>button>span{font-size:9px;opacity:.65}
+  .view-selector>button.active>span{opacity:1;border-bottom:1px solid #9fd5e4;padding-bottom:4px}
+  .view-selector>button>i,.selector-line{display:none}
+  .project-caption>p{font-size:7px;letter-spacing:.7px}
+  .project-caption>button{font-size:8px;letter-spacing:.2px}
+  .scroll-cue{font-size:8px}
+  .bottom-right>button{font-size:8px}
+}

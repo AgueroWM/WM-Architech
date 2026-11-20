@@ -1,0 +1,77 @@
+# Éclairage commun (aperçus et cuisson) : ciel physique + soleil de fin d'après-midi venant du sud-ouest.
+import bpy, math
+from mathutils import Vector
+
+SUN_ELEV = math.radians(34)
+SUN_AZIM = math.radians(292)   # azimut depuis +x (est), sens trigo : 270° = plein sud, 292° = sud-sud-est
+
+def sun_vector():
+    """Direction vers le soleil (repère Blender)."""
+    return Vector((math.cos(SUN_AZIM) * math.cos(SUN_ELEV), math.sin(SUN_AZIM) * math.cos(SUN_ELEV), math.sin(SUN_ELEV)))
+
+def setup(scene, sky_strength=0.12, sun_strength=7.0):
+    world = bpy.data.worlds.get('Ciel') or bpy.data.worlds.new('Ciel')
+    scene.world = world
+    try:
+        world.use_nodes = True
+    except Exception:
+        pass
+    nt = world.node_tree
+    nt.nodes.clear()
+    sky = nt.nodes.new('ShaderNodeTexSky')
+    sky.sky_type = 'MULTIPLE_SCATTERING'
+    sky.sun_disc = False
+    sky.sun_elevation = SUN_ELEV
+    sky.sun_rotation = math.radians(90) - SUN_AZIM + math.pi  # rotation Blender : 0 = +Y, sens horaire
+    bg = nt.nodes.new('ShaderNodeBackground')
+    bg.inputs['Strength'].default_value = sky_strength
+    out = nt.nodes.new('ShaderNodeOutputWorld')
+    nt.links.new(sky.outputs['Color'], bg.inputs['Color'])
+    nt.links.new(bg.outputs['Background'], out.inputs['Surface'])
+
+    sd = bpy.data.lights.get('Soleil') or bpy.data.lights.new('Soleil', 'SUN')
+    sd.energy = sun_strength
+    sd.color = (1.0, 0.9, 0.78)
+    sd.angle = math.radians(1.2)
+    so = bpy.data.objects.get('Soleil') or bpy.data.objects.new('Soleil', sd)
+    if so.name not in scene.collection.objects:
+        scene.collection.objects.link(so)
+    so.rotation_euler = (-sun_vector()).to_track_quat('-Z', 'Y').to_euler()
+    # les vitrages ne doivent pas bloquer le soleil (pas de caustiques dans Cycles)
+    for o in scene.objects:
+        if o.type == 'MESH' and o.name.endswith('_Verre'):
+            o.visible_shadow = False
+    return so
+
+def cycles_gpu(scene, samples=128):
+    scene.render.engine = 'CYCLES'
+    prefs = bpy.context.preferences.addons['cycles'].preferences
+    for t in ('OPTIX', 'CUDA'):
+        try:
+            prefs.compute_device_type = t
+            prefs.get_devices()
+            ok = False
+            for d in prefs.devices:
+                d.use = d.type == t
+                ok = ok or d.use
+            if ok:
+                break
+        except Exception:
+            continue
+    scene.cycles.device = 'GPU'
+    scene.cycles.samples = samples
+    scene.cycles.use_adaptive_sampling = True
+    scene.cycles.max_bounces = 6
+    scene.cycles.diffuse_bounces = 3
+    scene.cycles.glossy_bounces = 2
+    scene.cycles.transmission_bounces = 4
+    scene.cycles.transparent_max_bounces = 8
+    scene.cycles.caustics_reflective = False
+    scene.cycles.caustics_refractive = False
+    scene.cycles.sample_clamp_indirect = 8.0
+    for vt in ('AgX', 'Filmic', 'Standard'):
+        try:
+            scene.view_settings.view_transform = vt
+            break
+        except Exception:
+            continue

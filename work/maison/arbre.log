@@ -1,0 +1,44 @@
+02:05:49 | INFO: Data are loaded, start creating Blender stuff
+02:05:49 | INFO: Blender create Mesh node island_trees_01_blockout_cleaned
+02:05:54 | INFO: glTF import finished in 4.76s
+[  14.1s] rameaux 504584 faces
+[  14.1s] tronc 34787 faces
+[  14.1s] feuilles 1060032 faces
+[  14.9s] feuilles : 44168
+[  15.0s] couronne [-2.33 -2.21  0.64] [2.38 2.56 4.97]
+00:18.203  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+C:\Users\doccr\Desktop\projet code\WM architect\work\maison\arbre_scanne.py:124: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+[  15.7s] cellules 680 denses 511
+00:22.187  render           | Saved: 'C:\Users\doccr\AppData\Local\Temp\blender_a46968\bouquet.png'
+[  19.6s] bouquet 0 h 1.32 couverture 0.26
+00:27.078  render           | Saved: 'C:\Users\doccr\AppData\Local\Temp\blender_a46968\bouquet.png'
+[  24.5s] bouquet 1 h 1.94 couverture 0.36
+00:31.703  render           | Saved: 'C:\Users\doccr\AppData\Local\Temp\blender_a46968\bouquet.png'
+[  29.2s] bouquet 2 h 2.36 couverture 0.36
+00:37.219  render           | Saved: 'C:\Users\doccr\AppData\Local\Temp\blender_a46968\bouquet.png'
+[  34.7s] bouquet 3 h 2.72 couverture 0.5
+00:42.859  render           | Saved: 'C:\Users\doccr\AppData\Local\Temp\blender_a46968\bouquet.png'
+[  40.3s] bouquet 4 h 3.11 couverture 0.45
+00:47.766  render           | Saved: 'C:\Users\doccr\AppData\Local\Temp\blender_a46968\bouquet.png'
+[  45.2s] bouquet 5 h 3.39 couverture 0.31
+00:52.562  render           | Saved: 'C:\Users\doccr\AppData\Local\Temp\blender_a46968\bouquet.png'
+[  50.0s] bouquet 6 h 4.09 couverture 0.23
+00:56.859  render           | Saved: 'C:\Users\doccr\AppData\Local\Temp\blender_a46968\bouquet.png'
+[  54.3s] bouquet 7 h 4.76 couverture 0.12
+[  55.0s] atlas écrit C:\Users\doccr\Desktop\projet code\WM architect\work\maison\tex\olivier_bouquets.png
+C:\Users\doccr\Desktop\projet code\WM architect\work\maison\arbre_scanne.py:255: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+[  55.0s] cartes 954
+[  55.5s] décimé Olivier_Tronc 6957
+[  56.1s] rameaux îles 8357 gardées 81
+[  56.8s] décimé Olivier_Branches 1090
+01:10.141  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\arbre_apercu_a.png'
+01:27.984  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\arbre_apercu_b.png'
+[  85.4s] aperçus rendus
+[  85.4s] arbre final triangles ~ 9001
+Info: Saved as "arbre_olivier.blend"
+[  85.4s] OK C:\Users\doccr\Desktop\projet code\WM architect\work\maison\arbre_olivier.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

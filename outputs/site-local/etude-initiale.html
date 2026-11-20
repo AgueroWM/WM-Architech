@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071522" />
+  <meta name="description" content="Sites web 3D pour architectes et designers d’intérieur. Transformez vos projets en expériences interactives, directement dans le navigateur." />
+  <title>Vos espaces, autrement — Expériences web 3D</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+  <link rel="stylesheet" href="/src/style.css" />
+  <link rel="stylesheet" href="/src/refinements.css" />
+  <link rel="stylesheet" href="/src/atelier.css" />
+  <link rel="stylesheet" href="/src/seuil.css" />
+</head>
+<body>
+  <a class="skip" href="#approche">Passer la scène interactive</a>
+  <header class="header">
+    <a class="identity" href="#experience" aria-label="Revenir au début"><svg width="27" height="31" viewBox="0 0 27 31" fill="none" aria-hidden="true"><path d="M2 7 13.5 1 25 7v17l-11.5 6L2 24V7Z M2 7l11.5 6L25 7M13.5 13v17M7.5 4v17l12 6M19.5 4v17l-12 6" stroke="currentColor" stroke-width=".75"/></svg><span>espaces<span class="identity-dot">.</span></span><small>Architecture<br>digitale</small></a>
+    <nav aria-label="Navigation principale"><a href="#experience" class="nav-experience">L’expérience</a><a href="#atelier">L’atelier 3D</a><a href="#approche">L’approche</a><button class="contact-link" data-contact>Votre projet <span>↗</span></button></nav>
+  </header>
+  <main>
+    <section class="journey" id="experience" aria-label="Une expérience web 3D en cinq points de vue">
+      <div class="viewport">
+        <div class="stage" id="stage" role="img" aria-label="Pavillon architectural en 3D, sur une étendue d’eau, sous une neige légère. Le point de vue évolue au défilement."></div>
+        <div class="vignette"></div><div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="topline"><span><b class="live-dot"></b> Un site peut déjà être un lieu.</span><span>Architecture · Intérieurs · Espaces</span></div>
+        <div class="hero-copy" aria-live="polite" aria-atomic="true">
+          <p class="eyebrow"><span id="chapter-number">01</span><i></i><span id="chapter-label">La première impression</span></p>
+          <h1 id="chapter-title">Vous dessinez<br>des espaces.<br><em>Faites-les vivre.</em></h1>
+          <p class="lede" id="chapter-description">Des sites web 3D qui donnent à vos futurs clients une nouvelle façon de découvrir votre architecture.</p>
+          <div class="hero-actions"><button class="pill" id="discover">Entrer dans l’expérience <span>↘</span></button><button class="small-link" data-contact>Parlons de votre projet <span>↗</span></button></div>
+        </div>
+        <aside class="view-selector" aria-label="Choisir un point de vue"><p>Cinq regards</p><button class="active" data-view="0" aria-current="step"><span>01</span> L’ensemble <i></i></button><button data-view="1"><span>02</span> La lumière <i></i></button><button data-view="2"><span>03</span> La structure <i></i></button><button data-view="3"><span>04</span> L’intention <i></i></button><button data-view="4"><span>05</span> La rencontre <i></i></button><div class="selector-line"><b id="view-progress"></b></div></aside>
+        <div class="project-caption"><p>Étude immersive / 001</p><span id="view-caption">Le pavillon, entre matière et silence.</span><button id="inspect" aria-pressed="false">Révéler la structure <span>⌖</span></button><small id="hover-hint">Survolez le bâtiment pour explorer ses lignes.</small></div>
+        <div class="bottom-bar"><button class="scroll-cue" id="next"><span class="mouse-icon"></span><span>Défiler pour changer de perspective</span><b>↓</b></button><div class="bottom-right"><button id="motion" aria-pressed="false">Animations <span>ON</span></button><button id="sound" aria-pressed="false" aria-label="Activer l’ambiance sonore"><i class="sound-bars"><b></b><b></b><b></b><b></b></i><span>Son désactivé</span></button></div></div>
+        <div class="inspect-cursor" id="inspect-cursor" aria-hidden="true"><i></i><span>Structure</span></div>
+        <div class="loader" id="loader"><span class="loader-mark">e.</span><p>Une autre perspective se prépare.</p><div><i id="load-progress"></i></div><small id="load-status">Chargement de la scène 3D</small></div>
+        <div class="scene-error" id="scene-error" hidden><p>La scène 3D n’a pas pu démarrer.</p><button onclick="location.reload()">Réessayer ↗</button><a href="#approche">Découvrir notre approche ↓</a></div>
+      </div>
+    </section>
+    <section class="threshold-study" id="seuil" aria-labelledby="seuil-title">
+      <div class="threshold-copy">
+        <p>Étude d’ambiance · Pavillon sur le lac</p>
+        <h2 id="seuil-title">Que voit-on<br>depuis la pièce&nbsp;?</h2>
+        <p>La galerie longe l’eau. Une fois assis sur le tatami, on retrouve la rive entre deux montants de bois. Ce cadrage se joue dès le dessin du plan.</p>
+        <a href="#atelier">Explorer le plan en 3D <span aria-hidden="true">↘</span></a>
+      </div>
+      <figure>
+        <img src="/etude-seuil.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Trois vues d’intention. La pagode au bord du lac, la galerie en cèdre puis la rive encadrée par une cloison ouverte depuis le pavillon de thé." />
+        <figcaption><span>La rive</span><span>La galerie</span><span>La pièce</span></figcaption>
+      </figure>
+    </section>
+    <section class="atelier" id="atelier" aria-labelledby="atelier-title">
+      <div class="atelier-heading"><div><p class="eyebrow">02 / La preuve par l’expérience</p><h2 id="atelier-title">Un plan se lit.<br><em>Un lieu se comprend.</em></h2></div><p>Élevez le plan. Ouvrez le pavillon. Entrez.<br>Vos clients n’ont plus à tout imaginer.</p></div>
+      <div class="atelier-shell">
+        <aside class="atelier-tools">
+          <div class="atelier-id"><span class="atelier-dot"></span> Pavillon des quatre regards <small>Étude intérieure · 001</small></div>
+          <div class="tool-group"><label for="volume-slider">Du dessin à l’espace <output id="volume-value">100 %</output></label><input id="volume-slider" type="range" min="0" max="100" value="100" aria-label="Élévation du plan 2D en volume 3D" /><div class="range-labels"><button id="flat-view">Plan 2D</button><button id="volume-view">Volume 3D ↗</button></div></div>
+          <div class="tool-group"><p class="tool-label">Votre point de vue</p><div class="view-modes"><button data-lab-view="axon" class="selected" aria-pressed="true">Vue d’ensemble</button><button data-lab-view="inside" aria-pressed="false">Entrer dans le lieu <span>↗</span></button><button data-lab-view="free" aria-pressed="false">Exploration libre <span>⌖</span></button></div></div>
+          <div class="tool-group"><div class="tool-label-row"><label for="roof-slider">Ouvrir l’architecture</label><output id="roof-value">Ouvert</output></div><input id="roof-slider" type="range" min="0" max="100" value="100" aria-label="Soulever le toit et les étages" /><div class="range-labels"><span>Assemblé</span><span>Écorché</span></div><div class="floor-buttons" aria-label="Étages à afficher"><button data-floor="0" class="selected" aria-pressed="true">RDC</button><button data-floor="1" aria-pressed="false">RDC + étage</button></div></div>
+          <div class="tool-group"><div class="tool-label-row"><label for="hour-slider">La lumière au fil du jour</label><output id="hour-value">14:00</output></div><input id="hour-slider" type="range" min="6" max="22" value="14" step=".25" aria-label="Heure de l’ambiance lumineuse" /><div class="range-labels"><span>06:00</span><span>22:00</span></div><div class="season-buttons"><button data-season="summer" class="selected" aria-pressed="true">Été</button><button data-season="winter" aria-pressed="false">Hiver</button></div></div>
+          <div class="tool-group material-group"><p class="tool-label">Une matière, une atmosphère</p><div class="material-swatches"><button data-material="cedar" class="selected" aria-pressed="true" aria-label="Finition cèdre" title="Cèdre"><i></i><span>Cèdre</span></button><button data-material="oak" aria-pressed="false" aria-label="Finition chêne clair" title="Chêne clair"><i></i><span>Chêne</span></button><button data-material="dark" aria-pressed="false" aria-label="Finition bois sombre" title="Bois sombre"><i></i><span>Bois brûlé</span></button></div></div>
+          <button class="lab-reset" id="lab-reset">Revenir à l’état initial <span>↺</span></button>
+        </aside>
+        <div class="atelier-viewport">
+          <div class="drawing-top"><span><i></i> Maquette interactive</span><span id="lab-mode-label">Axonométrie / RDC</span></div>
+          <div id="lab-canvas" role="img" aria-label="Intérieur de pavillon japonais en 3D : tatamis, cloisons shoji, structure en bois et terrasse. Utilisez les contrôles pour le transformer."></div>
+          <div class="lab-hotspots" id="lab-hotspots"><button data-hotspot="0" aria-label="Découvrir la structure porteuse"><span>01</span></button><button data-hotspot="1" aria-label="Découvrir les cloisons shoji"><span>02</span></button><button data-hotspot="2" aria-label="Découvrir l’engawa"><span>03</span></button></div>
+          <div class="hotspot-card" id="hotspot-card" hidden><button id="close-hotspot" aria-label="Fermer le détail architectural">×</button><p id="hotspot-index">01 / Structure</p><h3 id="hotspot-title">Une structure qui se lit.</h3><p id="hotspot-description"></p></div>
+          <div class="drawing-bottom"><span class="compass">N ↑</span><span id="lab-guidance">Déplacez le curseur pour passer du plan au volume.</span><span class="scale-rule">0 ━━━ 5 m</span></div>
+          <div class="lab-loading" id="lab-loading">Préparation de l’atelier…</div>
+        </div>
+      </div>
+      <div class="atelier-footnote"><p>Intérieur de démonstration conçu pour cette expérience. Interprétation libre, distincte du modèle extérieur. Lumière indicative, sans simulation solaire certifiée.</p><div><span class="atelier-dot"></span><b id="lab-fps">—</b><span>FPS mesurés ici</span><i></i><span>Dans votre navigateur · sans logiciel à installer</span></div></div>
+      <div class="atelier-value"><span>Comprendre les volumes.</span><span>Comparer les matières.</span><span>Se projeter dans un lieu.</span></div>
+    </section>
+    <section class="approach" id="approche">
+      <div class="section-meta"><span>01 / Une autre présence en ligne</span><span>De l’image à l’espace</span></div>
+      <div class="approach-layout"><div class="plan-art" aria-hidden="true"><div class="plan-ring"></div><svg viewBox="0 0 480 480" fill="none"><g class="plan-lines" stroke="currentColor" stroke-width="1"><path d="M240 50 420 145v190L240 430 60 335V145L240 50Z"/><path d="m60 145 180 95 180-95M240 240v190M150 98v190l180 95M330 98v190l-180 95"/><path d="m105 169 135 71 135-71v143l-135 71-135-71V169Zm0 143 135-72 135 72M240 98v142M105 240l135-71 135 71"/><path d="m60 335 180-95 180 95M60 240l180-95 180 95M150 383V193l180-95M330 383V193L150 98"/></g><g stroke="currentColor" stroke-width=".5" opacity=".4"><path d="M25 145v190M20 145h10M20 335h10M60 450h360M60 445v10M420 445v10"/></g></svg><span class="plan-tag tag-a">01 / Votre projet</span><span class="plan-tag tag-b">02 / Une nouvelle dimension</span><span class="plan-coordinate">X 48° 51′ / Y 02° 21′</span></div><div class="approach-copy"><p class="eyebrow">L’espace ne tient pas dans une image.</p><h2>Votre architecture<br>a une présence.<br><em>Votre site aussi.</em></h2><p>La lumière change. Les matières se répondent. Un volume se comprend en tournant autour. C’est cette richesse que nous faisons entrer dans votre site.</p><p>Nous transformons vos projets en expériences 3D accessibles dans le navigateur, pour que vos visiteurs puissent les explorer et saisir ce qui rend votre travail singulier.</p><div class="service-row"><span>01</span><div><h3>Une vitrine à votre mesure</h3><p>Une identité, un récit et un parcours conçus autour de votre cabinet.</p></div></div><div class="service-row"><span>02</span><div><h3>Des projets à explorer</h3><p>Volumes, détails et intentions prennent vie grâce à l’interaction.</p></div></div><div class="service-row"><span>03</span><div><h3>Une rencontre qui commence</h3><p>Un chemin clair entre la découverte de votre travail et la prise de contact.</p></div></div></div></div>
+    </section>
+    <section class="invitation"><p class="eyebrow">Architectes · Designers d’intérieur · Concepteurs</p><h2>Et si votre prochain projet<br>commençait par <em>une visite ?</em></h2><button class="pill" data-contact>Imaginons votre expérience <span>↗</span></button><a href="#experience" class="back-top">Revoir l’expérience ↑</a></section>
+  </main>
+  <footer><span>espaces.</span><p>Des espaces conçus. Des expériences vécues.</p><small>Étude de direction créative · 2026</small></footer>
+  <dialog id="contact-dialog" aria-labelledby="contact-title"><button class="dialog-close" aria-label="Fermer">×</button><p class="eyebrow">Le début d’une conversation</p><h2 id="contact-title">Parlons de<br><em>votre espace.</em></h2><p>Pour imaginer votre expérience, commençons par votre activité et un projet que vous aimeriez mettre en lumière.</p><form id="brief-form"><label>Votre activité<select name="activity"><option>Cabinet d’architecture</option><option>Design d’intérieur</option><option>Construction et promotion</option><option>Autre activité</option></select></label><label>Le projet que vous imaginez<textarea name="project" rows="3" required placeholder="Un nouveau site, un portfolio immersif, un projet à explorer…"></textarea></label><button class="pill" type="submit">Préparer mon brief <span>↗</span></button><small>Votre brief sera téléchargé sur votre appareil. Aucun envoi automatique.</small></form></dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

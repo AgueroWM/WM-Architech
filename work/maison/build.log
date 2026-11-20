@@ -1,0 +1,33 @@
+C:\Users\doccr\Desktop\projet code\WM architect\work\maison\build_maison.py:72: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+02:17:46 | INFO: Data are loaded, start creating Blender stuff
+02:17:46 | INFO: Blender create Mesh node wood_root_bowl_50k_uv.001
+02:17:46 | INFO: glTF import finished in 0.05s
+02:17:46 | INFO: Data are loaded, start creating Blender stuff
+02:17:46 | INFO: Blender create Mesh node Cube.007
+02:17:46 | INFO: glTF import finished in 0.04s
+02:17:46 | INFO: Data are loaded, start creating Blender stuff
+02:17:46 | INFO: Blender create Mesh node Cylinder.003
+02:17:46 | INFO: glTF import finished in 0.05s
+02:17:46 | INFO: Data are loaded, start creating Blender stuff
+02:17:46 | INFO: Blender create Mesh node Cube.001
+02:17:46 | INFO: glTF import finished in 0.04s
+02:17:46 | INFO: Data are loaded, start creating Blender stuff
+02:17:46 | INFO: Blender create Mesh node Circle
+02:17:46 | INFO: Blender create Mesh node Circle.001
+02:17:46 | INFO: Blender create Mesh node low.008
+02:17:47 | INFO: glTF import finished in 0.23s
+02:17:48 | INFO: Data are loaded, start creating Blender stuff
+02:17:48 | INFO: Blender create Mesh node HaworthiaScan_Model_2.001
+02:17:48 | INFO: Blender create Mesh node Plane.118
+02:17:48 | INFO: Blender create Mesh node Plane.116
+02:17:48 | INFO: Blender create Mesh node Mesh
+02:17:48 | INFO: glTF import finished in 0.05s
+02:17:48 | INFO: Data are loaded, start creating Blender stuff
+02:17:48 | INFO: Blender create Mesh node Cylinder.009
+02:17:48 | INFO: glTF import finished in 0.04s
+Info: Saved as "maison_patio.blend"
+BUILD OK  objets maillés=136  triangles~=105921
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,8 @@
+00:03.235  blend            | Read blend: "C:\Users\doccr\Desktop\projet code\WM architect\work\maison\maison_patio.blend"
+00:04.891  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+07:35.625  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\visite\seuil.jpg'
+RENDU seuil.jpg 452 s
+RENDUS OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

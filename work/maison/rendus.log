@@ -1,0 +1,54 @@
+00:03.203  blend            | Read blend: "C:\Users\doccr\Desktop\projet code\WM architect\work\maison\maison_patio.blend"
+00:04.656  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+09:43.969  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\visite\seuil.jpg'
+RENDU seuil.jpg 581 s
+15:48.109  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\visite\patio.jpg'
+RENDU patio.jpg 945 s
+23:32.640  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\visite\entree.jpg'
+RENDU entree.jpg 1409 s
+31:35.562  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\visite\sejour.jpg'
+RENDU sejour.jpg 1892 s
+39:33.219  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\visite\repas.jpg'
+RENDU repas.jpg 2370 s
+47:17.500  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\visite\chambre.jpg'
+RENDU chambre.jpg 2834 s
+48:02.094  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\00.jpg'
+RENDU 00.jpg 2879 s
+48:45.484  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\01.jpg'
+RENDU 01.jpg 2922 s
+49:28.547  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\02.jpg'
+RENDU 02.jpg 2965 s
+50:11.547  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\03.jpg'
+RENDU 03.jpg 3008 s
+50:53.844  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\04.jpg'
+RENDU 04.jpg 3050 s
+51:36.750  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\05.jpg'
+RENDU 05.jpg 3093 s
+52:19.672  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\06.jpg'
+RENDU 06.jpg 3136 s
+53:01.656  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\07.jpg'
+RENDU 07.jpg 3178 s
+53:43.656  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\08.jpg'
+RENDU 08.jpg 3220 s
+54:25.562  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\09.jpg'
+RENDU 09.jpg 3262 s
+55:11.672  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\10.jpg'
+RENDU 10.jpg 3308 s
+55:58.062  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\11.jpg'
+RENDU 11.jpg 3355 s
+56:42.140  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\soleil\12.jpg'
+RENDU 12.jpg 3399 s
+01:00:49.344  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\matiere\rendu.jpg'
+RENDU rendu.jpg 3646 s
+C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus_site.py:95: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  look((-2.3, 5.2, 1.3), (4.0, -4.0, 1.5), lens=20)
+01:03:37.844  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\matiere\blanc.jpg'
+RENDU blanc.jpg 3814 s
+01:05:09.640  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\matiere\projet.jpg'
+RENDU projet.jpg 3906 s
+01:05:48.937  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\rendus\matiere\aerien.jpg'
+RENDU aerien.jpg 3946 s
+RENDUS OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,453 @@
+00:02.156  blend            | Read blend: "C:\Users\doccr\Desktop\projet code\WM architect\work\maison\maison_patio.blend"
+00:03.390  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[   0.0s] atlas {'lm_terrain': 1, 'lm_sols': 11, 'lm_murs': 23, 'lm_mobilier': 73, 'lm_toit': 4} végétation 17
+[   0.2s] UV lm_terrain
+[   2.7s] UV lm_sols
+[  25.7s] UV lm_murs
+[  27.3s] UV lm_mobilier
+[  51.3s] UV lm_toit
+Info: Baking map saved to internal image, save it externally or pack it
+[  64.9s] cuit lm_terrain
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 303.0s] cuit lm_sols
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 708.7s] cuit lm_murs
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[1074.7s] cuit lm_mobilier
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[1189.7s] cuit lm_toit
+C:\Users\doccr\Desktop\projet code\WM architect\work\maison\bake_export.py:116: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  scene.compositing_node_group = ng
+C:\Users\doccr\Desktop\projet code\WM architect\work\maison\bake_export.py:133: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  scene.compositing_node_group = None
+[1194.0s] débruité OIDN
+[1197.2s] débruité OIDN
+[1200.3s] débruité OIDN
+[1201.6s] débruité OIDN
+[1203.3s] débruité OIDN
+[1299.7s] végétation cuite
+[1300.2s] échelle K = 1.2799270153045654
+[1300.5s] écrit lm_terrain
+[1302.0s] écrit lm_sols
+[1303.2s] écrit lm_murs
+[1303.6s] écrit lm_mobilier
+[1304.3s] écrit lm_toit
+22:28.844  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\export_v2\env_patio.jpg'
+[1345.5s] environnement rendu
+24:08.594  render           | Saved: 'C:\Users\doccr\Desktop\projet code\WM architect\work\maison\export_v2\ciel.jpg'
+[1445.2s] ciel rendu
+Info: Saved as "maison_patio_cuit.blend"
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+01:15:58 | INFO: Starting glTF 2.0 export
+01:15:58 | INFO: Extracting primitive: Spots_Encastres
+01:15:58 | INFO: Primitives created: 2
+01:15:58 | INFO: Extracting primitive: Pas_Entree
+01:16:02 | INFO: Primitives created: 1
+01:16:02 | INFO: Extracting primitive: Terrain
+01:16:06 | INFO: Primitives created: 1
+01:16:06 | INFO: Extracting primitive: Jardin_Gravier
+01:16:11 | INFO: Primitives created: 1
+01:16:11 | INFO: Extracting primitive: Jardin_Massifs
+01:16:11 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:16:11 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:16:11 | INFO: Primitives created: 2
+01:16:11 | INFO: Extracting primitive: Jardin_Rochers
+01:16:13 | INFO: Primitives created: 1
+01:16:13 | INFO: Extracting primitive: Olivier_Jardin_Est_Feuillage
+01:16:13 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:16:13 | INFO: Primitives created: 1
+01:16:13 | INFO: Extracting primitive: Olivier_Jardin_Est_Tronc
+01:16:16 | INFO: Primitives created: 1
+01:16:16 | INFO: Extracting primitive: Olivier_Jardin_Nord_Feuillage
+01:16:16 | INFO: Primitives created: 1
+01:16:16 | INFO: Extracting primitive: Olivier_Jardin_Nord_Tronc
+01:16:16 | INFO: Primitives created: 1
+01:16:16 | INFO: Extracting primitive: Olivier_Jardin_Ouest_Feuillage
+01:16:16 | INFO: Primitives created: 1
+01:16:16 | INFO: Extracting primitive: Olivier_Jardin_Ouest_Tronc
+01:16:16 | INFO: Primitives created: 1
+01:16:16 | INFO: Extracting primitive: Porte_Entree_Pivotante
+01:16:20 | INFO: Primitives created: 2
+01:16:20 | INFO: Extracting primitive: Bureau_Chene
+01:16:26 | INFO: Primitives created: 6
+01:16:26 | INFO: Extracting primitive: Chaise_Bureau
+01:16:29 | INFO: Primitives created: 2
+01:16:29 | INFO: Extracting primitive: Etagere_Bureau
+01:16:29 | INFO: Primitives created: 6
+01:16:29 | INFO: Extracting primitive: Fenetre_Bureau_Cadre
+01:16:29 | INFO: Primitives created: 1
+01:16:29 | INFO: Extracting primitive: Porte_Vitree_Bureau_Cadre
+01:16:29 | INFO: Primitives created: 1
+01:16:29 | INFO: Extracting primitive: Sol_Bureau
+01:16:32 | INFO: Primitives created: 1
+01:16:32 | INFO: Extracting primitive: Tapis_Bureau
+01:16:35 | INFO: Primitives created: 1
+01:16:35 | INFO: Extracting primitive: Baie_Chambre_Menuiserie
+01:16:35 | INFO: Primitives created: 2
+01:16:35 | INFO: Extracting primitive: Banc_Lit
+01:16:37 | INFO: Primitives created: 2
+01:16:37 | INFO: Extracting primitive: Chevet_1
+01:16:37 | INFO: Primitives created: 4
+01:16:37 | INFO: Extracting primitive: Chevet_2
+01:16:37 | INFO: Primitives created: 4
+01:16:37 | INFO: Extracting primitive: Dressing_Chene
+01:16:37 | INFO: Primitives created: 3
+01:16:37 | INFO: Extracting primitive: Fauteuil_Chambre
+01:16:40 | INFO: Primitives created: 2
+01:16:40 | INFO: Extracting primitive: Fenetre_Chambre_Cadre
+01:16:40 | INFO: Primitives created: 1
+01:16:40 | INFO: Extracting primitive: Lit
+01:16:43 | INFO: Primitives created: 4
+01:16:43 | INFO: Extracting primitive: Sol_Chambre
+01:16:43 | INFO: Primitives created: 1
+01:16:43 | INFO: Extracting primitive: Tableau_Chambre
+01:16:43 | INFO: Primitives created: 2
+01:16:43 | INFO: Extracting primitive: Tapis_Chambre
+01:16:43 | INFO: Primitives created: 1
+01:16:43 | INFO: Extracting primitive: Voilage_Chambre_1
+01:16:45 | INFO: Primitives created: 1
+01:16:45 | INFO: Extracting primitive: Baie_Cuisine_Menuiserie
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Cuisine_Colonnes
+01:16:45 | INFO: Primitives created: 3
+01:16:45 | INFO: Extracting primitive: Cuisine_Lineaire
+01:16:45 | INFO: Primitives created: 9
+01:16:45 | INFO: Extracting primitive: Fenetre_Cuisine_Cadre
+01:16:45 | INFO: Primitives created: 1
+01:16:45 | INFO: Extracting primitive: Ilot_Central
+01:16:45 | INFO: Primitives created: 4
+01:16:45 | INFO: Extracting primitive: Sol_Cuisine
+01:16:45 | INFO: Primitives created: 1
+01:16:45 | INFO: Extracting primitive: Suspensions_Ilot
+01:16:45 | INFO: Primitives created: 3
+01:16:45 | INFO: Extracting primitive: Tabouret_1
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Tabouret_2
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Tabouret_3
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Voilage_Cuisine
+01:16:45 | INFO: Primitives created: 1
+01:16:45 | INFO: Extracting primitive: Baie_Entree_Menuiserie
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Console_Entree
+01:16:45 | INFO: Primitives created: 5
+01:16:45 | INFO: Extracting primitive: Miroir_Rond
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Sol_Entree
+01:16:45 | INFO: Primitives created: 1
+01:16:45 | INFO: Extracting primitive: Tabouret_Pierre
+01:16:45 | INFO: Primitives created: 1
+01:16:45 | INFO: Extracting primitive: Tapis_Entree
+01:16:45 | INFO: Primitives created: 1
+01:16:45 | INFO: Extracting primitive: Banc_Pierre_Patio
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Chaise_Longue_1
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Chaise_Longue_2
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Jardiniere_Lavandes
+01:16:45 | INFO: Primitives created: 2
+01:16:45 | INFO: Extracting primitive: Jardiniere_Patio
+01:16:50 | INFO: Primitives created: 2
+01:16:50 | INFO: Extracting primitive: Jarre_Plante_2
+01:16:50 | INFO: Primitives created: 1
+01:16:50 | INFO: Extracting primitive: Jarre_Plante_3
+01:16:50 | INFO: Primitives created: 1
+01:16:50 | INFO: Extracting primitive: Jarre_Terre_Cuite_1
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Jarre_Terre_Cuite_2
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Jarre_Terre_Cuite_3
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Jarre_Terre_Cuite_4
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Massif_Olivier_Bordure
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Massif_Olivier_Lavandes
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Massif_Olivier_Rochers
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Massif_Olivier_Terre
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Olivier_Jarre_1_Feuillage
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Olivier_Jarre_1_Tronc
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Olivier_Jarre_4_Feuillage
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Olivier_Jarre_4_Tronc
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Olivier_Patio_Feuillage
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Olivier_Patio_Tronc
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Patio_Dallage
+01:16:51 | INFO: Primitives created: 1
+01:16:51 | INFO: Extracting primitive: Table_Appoint_Patio
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Baie_Salle_A_Manger_Menuiserie
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Buffet_Chene
+01:16:51 | INFO: Primitives created: 6
+01:16:51 | INFO: Extracting primitive: Chaise_1
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Chaise_2
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Chaise_3
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Chaise_4
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Chaise_5
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Chaise_6
+01:16:51 | INFO: Primitives created: 2
+01:16:51 | INFO: Extracting primitive: Plante_Table_Repas
+01:16:52 | INFO: Primitives created: 1
+01:16:52 | INFO: Extracting primitive: Sol_Salle_A_Manger
+01:16:52 | INFO: Primitives created: 1
+01:16:52 | INFO: Extracting primitive: Suspension_Dome
+01:16:52 | INFO: Primitives created: 3
+01:16:52 | INFO: Extracting primitive: Table_Repas_Chene
+01:16:52 | INFO: Primitives created: 2
+01:16:52 | INFO: Extracting primitive: Vase_Buffet
+01:16:52 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:16:52 | INFO: Primitives created: 1
+01:16:52 | INFO: Extracting primitive: Voilage_Salle_A_Manger
+01:16:52 | INFO: Primitives created: 1
+01:16:52 | INFO: Extracting primitive: Baignoire_Ilot
+01:16:52 | INFO: Primitives created: 2
+01:16:52 | INFO: Extracting primitive: Fenetre_Bain_Cadre
+01:16:52 | INFO: Primitives created: 1
+01:16:52 | INFO: Extracting primitive: Lambris_Travertin_Bain
+01:16:52 | INFO: Primitives created: 1
+01:16:52 | INFO: Extracting primitive: Meuble_Vasque
+01:16:52 | INFO: Primitives created: 5
+01:16:52 | INFO: Extracting primitive: Sol_Salle_De_Bain
+01:16:52 | INFO: Primitives created: 1
+01:16:52 | INFO: Extracting primitive: Tabouret_Bain
+01:16:52 | INFO: Primitives created: 4
+01:16:52 | INFO: Extracting primitive: Baie_Sejour_Menuiserie
+01:16:52 | INFO: Primitives created: 2
+01:16:52 | INFO: Extracting primitive: Banquette_Fenetre
+01:16:52 | INFO: Primitives created: 3
+01:16:52 | INFO: Extracting primitive: Bibliotheque_Chene
+01:16:52 | INFO: Primitives created: 8
+01:16:52 | INFO: Extracting primitive: Canape_Lin
+01:16:52 | INFO: Primitives created: 4
+01:16:52 | INFO: Extracting primitive: Coupe_Bois_Sejour
+01:16:53 | INFO: Primitives created: 1
+01:16:53 | INFO: Extracting primitive: Enfilade_Sejour
+01:16:53 | INFO: Primitives created: 4
+01:16:53 | INFO: Extracting primitive: Fauteuil_Sejour
+01:16:54 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:16:55 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:16:55 | INFO: Primitives created: 2
+01:16:55 | INFO: Extracting primitive: Fenetre_Sejour_Bandeau_Cadre
+01:16:55 | INFO: Primitives created: 1
+01:16:55 | INFO: Extracting primitive: Fenetre_Sejour_Ouest_Cadre
+01:16:55 | INFO: Primitives created: 1
+01:16:55 | INFO: Extracting primitive: Lampadaire_Champignon
+01:16:55 | INFO: Primitives created: 3
+01:16:55 | INFO: Extracting primitive: Sol_Sejour
+01:16:55 | INFO: Primitives created: 1
+01:16:55 | INFO: Extracting primitive: Table_Basse_Travertin
+01:16:55 | INFO: Primitives created: 3
+01:16:55 | INFO: Extracting primitive: Tableau_Sejour
+01:16:55 | INFO: Primitives created: 4
+01:16:55 | INFO: Extracting primitive: Tapis_Sejour
+01:16:55 | INFO: Primitives created: 1
+01:16:55 | INFO: Extracting primitive: Vase_Enfilade_1
+01:16:55 | INFO: Primitives created: 1
+01:16:55 | INFO: Extracting primitive: Vase_Enfilade_2
+01:16:56 | INFO: Primitives created: 1
+01:16:56 | INFO: Extracting primitive: Voilage_Sejour
+01:16:56 | INFO: Primitives created: 1
+01:16:56 | INFO: Extracting primitive: Appui_Fenetre_Bureau
+01:16:56 | INFO: Primitives created: 1
+01:16:56 | INFO: Extracting primitive: Appui_Fenetre_Chambre
+01:16:56 | INFO: Primitives created: 1
+01:16:56 | INFO: Extracting primitive: Cloison_Bain_Entree
+01:17:00 | INFO: Primitives created: 1
+01:17:00 | INFO: Extracting primitive: Cloison_Bain_Sejour
+01:17:00 | INFO: Primitives created: 1
+01:17:00 | INFO: Extracting primitive: Cloison_Chambre
+01:17:00 | INFO: Primitives created: 1
+01:17:00 | INFO: Extracting primitive: Linteau_Entree_Sejour
+01:17:00 | INFO: Primitives created: 1
+01:17:00 | INFO: Extracting primitive: Mur_Bureau_Est
+01:17:03 | INFO: Primitives created: 2
+01:17:03 | INFO: Extracting primitive: Mur_Bureau_Nord
+01:17:03 | INFO: Primitives created: 2
+01:17:03 | INFO: Extracting primitive: Mur_Bureau_Ouest
+01:17:03 | INFO: Primitives created: 2
+01:17:03 | INFO: Extracting primitive: Mur_Bureau_Sud
+01:17:03 | INFO: Primitives created: 2
+01:17:03 | INFO: Extracting primitive: Mur_Entree_Rue
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Mur_Est_Cuisine
+01:17:03 | INFO: Primitives created: 2
+01:17:03 | INFO: Extracting primitive: Mur_Jardin_Est
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Mur_Jardin_Est_Couvertine
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Mur_Nord
+01:17:03 | INFO: Primitives created: 3
+01:17:03 | INFO: Extracting primitive: Mur_Ouest
+01:17:03 | INFO: Primitives created: 3
+01:17:03 | INFO: Extracting primitive: Mur_Sud_Chambre
+01:17:03 | INFO: Primitives created: 2
+01:17:03 | INFO: Extracting primitive: Muret_Patio
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Muret_Patio_Couvertine
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Pile_Pierre_Cuisine
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Pile_Pierre_Sud
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Toiture_Annexe
+01:17:03 | INFO: Primitives created: 2
+01:17:03 | INFO: Extracting primitive: Toiture_Bandeau
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Toiture_Dalle
+01:17:03 | INFO: Primitives created: 2
+01:17:03 | INFO: Extracting primitive: Toiture_Joints_Debout
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Baie_Chambre_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Baie_Cuisine_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Baie_Entree_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Baie_Salle_A_Manger_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Baie_Sejour_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Fenetre_Bain_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Fenetre_Bureau_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Fenetre_Chambre_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Fenetre_Cuisine_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Fenetre_Sejour_Bandeau_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Fenetre_Sejour_Ouest_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Extracting primitive: Porte_Vitree_Bureau_Verre
+01:17:03 | INFO: Primitives created: 1
+01:17:03 | INFO: Finished glTF 2.0 export in 64.95762062072754 s
+
+[1514.1s] EXPORT OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

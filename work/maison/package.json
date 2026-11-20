@@ -1,0 +1,14 @@
+{
+  "name": "maison-patio-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Pipeline local : textures procédurales -> Blender (modèle + cuisson lumière) -> GLB optimisé",
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.2.1",
+    "@gltf-transform/core": "^4.2.1",
+    "@gltf-transform/extensions": "^4.2.1",
+    "@gltf-transform/functions": "^4.2.1",
+    "meshoptimizer": "^0.25.0",
+    "sharp": "^0.34.4"
+  }
+}

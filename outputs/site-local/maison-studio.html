@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison patio — studio du modèle</title>
+  <style>
+    :root { --ink: #2b2620; --paper: #f4f0e8; --line: rgba(43, 38, 32, .14); --accent: #8a6a46; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: #d9d4cb; color: var(--ink); font: 14px/1.4 Georgia, 'Times New Roman', serif; }
+    #scene { position: fixed; inset: 0; }
+    #scene canvas { display: block; }
+    aside { position: fixed; top: 16px; left: 16px; width: 248px; max-height: calc(100% - 32px); overflow: auto; padding: 18px 16px; background: rgba(244, 240, 232, .88); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 6px; }
+    h1 { margin: 0 0 2px; font-size: 19px; font-weight: 400; letter-spacing: .01em; }
+    p.sous { margin: 0 0 14px; font: 11px/1.4 ui-monospace, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; color: #7a7066; }
+    h2 { margin: 16px 0 6px; font: 10px ui-monospace, Consolas, monospace; letter-spacing: .14em; text-transform: uppercase; color: #8a8076; }
+    #vues { display: grid; gap: 2px; }
+    button { all: unset; cursor: pointer; padding: 6px 8px; border-radius: 4px; font-size: 14px; }
+    button:hover { background: rgba(138, 106, 70, .1); }
+    button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+    button:focus-visible { outline: 2px solid var(--accent); }
+    #toit { display: block; width: 100%; border: 1px solid var(--line); text-align: center; }
+    label { display: grid; gap: 6px; font-size: 13px; margin-top: 10px; }
+    input[type=range] { width: 100%; accent-color: var(--accent); }
+    #mesures, #statut { font: 11px ui-monospace, Consolas, monospace; color: #6d645b; }
+    #statut { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 13px; }
+    footer { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+    @media (max-width: 700px) { aside { top: auto; bottom: 12px; left: 12px; right: 12px; width: auto; max-height: 42vh; } }
+  </style>
+</head>
+<body>
+  <div id="scene"></div>
+  <aside>
+    <h1>Maison patio</h1>
+    <p class="sous">Étude du modèle 3D</p>
+    <h2>Points de vue</h2>
+    <nav id="vues" aria-label="Points de vue"></nav>
+    <h2>Maquette</h2>
+    <button id="toit" aria-pressed="false">Soulever la toiture</button>
+    <label>Intensité lumineuse <input id="lumiere" type="range" min="40" max="160" value="100" /></label>
+    <footer><div id="mesures">—</div></footer>
+  </aside>
+  <div id="statut">Chargement…</div>
+  <script type="module" src="/src/maison-studio.js"></script>
+</body>
+</html>
