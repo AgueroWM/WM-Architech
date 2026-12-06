@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#efe9df" />
-  <meta name="description" content="Studio de visualisation 3D pour architectes, promoteurs, constructeurs et chefs de projet BTP : images photoréalistes, visites 3D et sites immersifs qui font comprendre, ressentir et choisir vos projets avant qu’ils existent." />
-  <title>WM Architech — Faites ressentir vos projets avant qu’ils existent</title>
+  <meta name="description" content="Maquettes 3D, visites interactives et sites immersifs pour l’architecture, l’immobilier, l’hôtellerie, le commerce et la culture. De l’appartement au quartier, votre projet se visite avant d’être construit." />
+  <title>WM Architech — Votre projet se visite avant d’être construit</title>
   <script>
     // la démonstration repart toujours du début ; un lien direct (#offre, #visite=…) est rejoué après l'ouverture
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -15,41 +15,41 @@
   <link rel="stylesheet" href="/src/v3/style.css" />
   <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="WM Architech — Faites ressentir vos projets avant qu’ils existent" />
-  <meta property="og:description" content="Images photoréalistes, visites 3D et sites immersifs pour architectes, promoteurs, constructeurs et chefs de projet BTP." />
+  <meta property="og:title" content="WM Architech — Votre projet se visite avant d’être construit" />
+  <meta property="og:description" content="Maquettes 3D, visites interactives et sites immersifs, de l’appartement au quartier." />
   <meta property="og:image" content="/assets/v3/repli/hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body class="is-intro">
-  <a class="skip-link" href="#offre">Aller directement à l’offre</a>
+  <a class="skip-link" href="#offre">Aller directement aux formules et budgets</a>
   <div class="voile" id="voile" aria-hidden="true"></div>
   <div class="retour" id="retour" hidden role="status">
     <span>Bon retour.</span>
     <a href="#film" id="reprendre">Reprendre où vous en étiez</a>
-    <a href="#offre" data-aller="#offre">Aller à l’offre</a>
+    <a href="#offre" data-aller="#offre">Formules et budgets</a>
     <button type="button" id="retour-fermer" aria-label="Fermer">✕</button>
   </div>
 
   <header class="hdr" id="hdr">
     <a class="brand" href="#top" data-aller="0" aria-label="WM Architech, retour au début"><span>WM Architech</span><small>Visualisation 3D<br>architecture & immobilier</small></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#film" data-aller="0.075" data-nav="demo">La démonstration</a>
-      <a href="#film" data-aller="0.7" data-nav="visite">La visite</a>
-      <a href="#offre" data-aller="#offre" data-nav="offre">L’offre</a>
+      <a href="#film" data-aller="0.075" data-nav="demo">Démonstration</a>
+      <a href="#film" data-aller="0.665" data-nav="visite">La visite</a>
+      <!-- « Projets » en suspens : revient avec la section, quand de vrais projets la remplaceront -->
+      <a href="#offre" data-aller="#offre" data-nav="offre">Formules et budgets</a>
       <a href="#methode" data-aller="#methode" data-nav="methode">Méthode</a>
     </nav>
     <a class="hdr-cta" href="#contact" data-aller="#contact" data-nav="contact">Votre projet <span aria-hidden="true">↗</span></a>
   </header>
 
-  <!-- Scène 3D persistante : ouverture, la maison sur l'eau, le plan, la matière, la visite -->
+  <!-- Scène 3D persistante : ouverture, la maison sur l'eau, le plan, la vague de matière, la visite -->
   <div class="stage" id="stage" aria-hidden="true">
     <canvas id="scene"></canvas>
     <div class="stage-shade"></div>
     <div class="plan-labels" id="plan-labels"></div>
-    <div class="pins" id="pins"></div>
   </div>
 
-  <!-- Ouverture : le plan se dessine dans les nuages pendant le chargement, le manifeste se lit en entier -->
+  <!-- Ouverture : le plan se dessine pendant le chargement, le manifeste se lit en entier -->
   <div class="intro" id="intro" role="status" aria-live="polite">
     <div class="intro-top"><span>WM Architech</span><span>Maison patio · projet de démonstration</span></div>
     <p class="intro-line" id="intro-line"></p>
@@ -61,240 +61,281 @@
   </div>
 
   <main id="top">
-    <!-- La démonstration : un seul film au défilement, en quatre actes -->
-    <section class="film" id="film" aria-label="Démonstration&nbsp;: une maison, de l’extérieur à la visite intérieure">
+    <!-- La démonstration : un seul film au défilement, en trois actes -->
+    <section class="film" id="film" aria-label="Démonstration&nbsp;: une maison, de l’image à la visite intérieure">
       <div class="film-layer">
         <article class="beat beat-hero" data-beat="hero" data-repli="hero">
-          <p class="kicker">Studio de visualisation 3D · architecture & immobilier</p>
-          <h1>Faites ressentir vos projets <em>avant qu’ils existent.</em></h1>
-          <p class="lede" data-p="hero">Images photoréalistes, visites 3D et sites immersifs&nbsp;: vos clients comprennent le projet au premier regard, s’y projettent, et décident. Cette page en est la démonstration, calculée en direct sur votre écran.</p>
-          <div class="qualif" role="group" aria-label="Vous êtes">
-            <span>Vous êtes</span>
-            <button type="button" data-profil-choix="architecte" aria-pressed="false">Architecte</button>
-            <button type="button" data-profil-choix="promoteur" aria-pressed="false">Promoteur</button>
-            <button type="button" data-profil-choix="constructeur" aria-pressed="false">Constructeur</button>
-            <button type="button" data-profil-choix="chef" aria-pressed="false">Chef de projet BTP</button>
-          </div>
-          <div class="actions">
-            <a class="btn btn-light" href="#film" data-aller="0.075">Voir la démonstration <span aria-hidden="true">↓</span></a>
-            <a class="btn btn-ghost" href="#offre" data-aller="#offre">Ce que nous ferons pour vous <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="hero-note" id="hero-merci" aria-live="polite"></p>
+          <p class="kicker">Visualisation 3D · architecture & immobilier</p>
+          <h1>Votre projet se visite <em>avant d’être construit.</em></h1>
+          <p class="lede" data-p="hero" data-sans3d="Maquettes 3D, visites interactives et sites immersifs.">Cette maison est calculée en direct, sur votre écran.</p>
         </article>
 
         <article class="beat beat-card" data-beat="facade" data-repli="facade">
           <p class="kicker"><b>01</b>L’image</p>
-          <h2>Votre projet, <em>dans sa vraie lumière.</em></h2>
-          <p data-p="facade">La bonne heure, le bon cadrage, les vrais matériaux&nbsp;: une image qu’on croirait photographiée. Celle qui défend votre projet au permis, au concours et sur la plaquette.</p>
-          <p class="livrable"><span>Livrable</span>Images 4K<span>Délai indicatif</span>1 à 2 semaines</p>
-        </article>
-
-        <article class="beat beat-card beat-right" data-beat="patio">
-          <p class="kicker">L’idée forte</p>
-          <h2>Ce qui le rend unique, <em>au premier regard.</em></h2>
-          <p>Un patio, une galerie, un olivier. Nous cherchons le point de vue qui raconte votre idée, celui que vos plans ne montrent pas.</p>
+          <h2>La bonne lumière, <em>les vrais matériaux.</em></h2>
+          <p data-p="facade">Une image qu’on croirait photographiée, pour le permis, le concours et la commercialisation.</p>
+          <p class="livrable"><span>Livrable</span>Images 4K<span>Inclus</span>dès Essentiel</p>
         </article>
 
         <article class="beat beat-plan" data-beat="plan" data-repli="plan">
-          <p class="kicker"><b>02</b>Du plan au volume</p>
-          <h2>Un plan se déchiffre. <em>Une maquette se comprend.</em></h2>
-          <p data-p="plan">DWG, PDF, Revit, ArchiCAD, SketchUp&nbsp;: nous partons de vos fichiers et respectons chaque cote. Vous validez chaque étape.</p>
+          <p class="kicker"><b>02</b>Du plan à la maison</p>
+          <h2>Vos plans, <em>construits pièce par pièce.</em></h2>
+          <p data-p="plan">DWG, PDF, Revit, ArchiCAD ou SketchUp&nbsp;: chaque cote est respectée, chaque étape validée avec vous.</p>
           <ol class="steps" id="steps">
             <li><b>01</b> Le tracé</li>
-            <li><b>02</b> Les volumes</li>
+            <li><b>02</b> Les murs</li>
             <li><b>03</b> Les ouvertures<i class="pastille pastille-baie" aria-hidden="true"></i></li>
             <li><b>04</b> L’aménagement<i class="pastille pastille-mobilier" aria-hidden="true"></i></li>
             <li><b>05</b> La toiture</li>
+            <li><b>06</b> Les matières<i class="pastille pastille-matiere" aria-hidden="true"></i></li>
           </ol>
           <dl class="facts">
-            <div><dt>Surface habitable</dt><dd><span data-count="140">140</span> m²</dd></div>
-            <div><dt>Patio</dt><dd><span data-count="90">90</span> m²</dd></div>
-            <div><dt>Objets modélisés</dt><dd><span data-count="134">134</span></dd></div>
+            <div><dt>Surface habitable</dt><dd>140 m²</dd></div>
+            <div><dt>Patio</dt><dd>90 m²</dd></div>
+            <div><dt>Objets posés</dt><dd><span id="compte">0</span></dd></div>
           </dl>
         </article>
 
-        <article class="beat beat-card beat-mat" data-beat="matiere" data-repli="matiere">
-          <p class="kicker"><b>03</b>La matière</p>
-          <h2>Glissez&nbsp;: <em>la maquette devient matière.</em></h2>
-          <p data-p="matiere">Pierre, enduit, chêne, zinc&nbsp;: vos références, reproduites à partir de matières réelles. Changez une finition&nbsp;: toute la maquette suit.</p>
-          <p class="hint" id="mat-hint"><span class="drag-icon" aria-hidden="true"></span>Glissez sur la maison</p>
-          <div class="finitions" role="group" aria-label="Essayez une finition d’enduit">
-            <span>Essayez l’enduit</span>
-            <button type="button" data-finition="chaux" aria-pressed="true"><i style="--c:#ece5d8"></i>Chaux</button>
-            <button type="button" data-finition="ocre" aria-pressed="false"><i style="--c:#d9a374"></i>Ocre</button>
-            <button type="button" data-finition="perle" aria-pressed="false"><i style="--c:#b9c0c4"></i>Perle</button>
-          </div>
-        </article>
-
-        <article class="beat beat-card beat-right" data-beat="maquette">
+        <article class="beat beat-card beat-right" data-beat="maquette" data-repli="matiere">
           <p class="kicker">Une seule maquette</p>
           <h2>Images, visite, site&nbsp;: <em>tout part d’elle.</em></h2>
-          <p>Le projet évolue&nbsp;? Nous mettons la maquette à jour, et toutes les vues suivent. Rien n’est à refaire.</p>
+          <p>Le projet change&nbsp;? La maquette est mise à jour, et toutes les vues suivent.</p>
         </article>
 
         <article class="beat beat-card" data-beat="visite" data-repli="visite">
-          <p class="kicker"><b>04</b>La visite</p>
+          <p class="kicker"><b>03</b>La visite</p>
           <h2>Entrez. <em>Vraiment.</em></h2>
-          <p data-p="visite">Pas une suite de photos à 360°&nbsp;: une vraie maquette 3D, où l’on marche librement. Elle s’ouvre par un simple lien, sur téléphone comme sur ordinateur.</p>
-          <p class="livrable"><span>Livrable</span>Visite 3D par simple lien<span>Délai indicatif</span>2 à 3 semaines</p>
+          <p data-p="visite">Une vraie maquette 3D, pas des photos à 360°. Elle s’ouvre d’un simple lien, sur téléphone comme sur ordinateur.</p>
+          <p class="livrable"><span>Livrable</span>Visite 3D par simple lien<span>Inclus</span>dès Essentiel</p>
           <p class="hint" id="look-hint"><span class="drag-icon" aria-hidden="true"></span>Glissez pour regarder autour de vous</p>
-        </article>
-
-        <article class="beat beat-card beat-quote" data-beat="sejour">
-          <p class="kicker">Le séjour</p>
-          <h2>On oublie les surfaces. <em>Pas cette lumière.</em></h2>
         </article>
 
         <article class="beat beat-card beat-final" data-beat="final" data-repli="final">
           <p class="kicker">La salle à manger, vers le patio</p>
           <h2>C’est ce souvenir <em>qui fait signer.</em></h2>
-          <p data-p="final">Vos clients ne retiennent pas une fiche technique. Ils retiennent ce qu’ils ont ressenti en visitant.</p>
+          <p data-p="final">On ne retient pas une fiche technique. On retient ce qu’on a ressenti en visitant.</p>
           <div class="actions">
             <button class="btn btn-light" type="button" data-libre>Explorer la maison librement <span aria-hidden="true">↗</span></button>
-            <a class="btn btn-ghost" href="#offre" data-aller="#offre">Ce que nous ferons pour vous <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#offre" data-aller="#offre">Formules et budgets <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
-        <div class="film-progress" aria-hidden="true"><i id="film-bar"></i></div>
         <nav class="chapitres" id="chapitres" aria-label="Chapitres de la démonstration">
           <a href="#film" data-aller="0.075"><b>01</b><span>L’image</span><i></i></a>
-          <a href="#film" data-aller="0.28"><b>02</b><span>Le plan</span><i></i></a>
-          <a href="#film" data-aller="0.535"><b>03</b><span>La matière</span><i></i></a>
-          <a href="#film" data-aller="0.7"><b>04</b><span>La visite</span><i></i></a>
+          <a href="#film" data-aller="0.27"><b>02</b><span>Le plan</span><i></i></a>
+          <a href="#film" data-aller="0.665"><b>03</b><span>La visite</span><i></i></a>
         </nav>
         <div class="scroll-hint" id="scroll-hint" aria-hidden="true"><span>Faites défiler</span><i></i></div>
       </div>
     </section>
 
-    <!-- L'offre : ce que les clients y gagnent, trois formats, ce qui écarte le risque -->
-    <section class="offre paper" id="offre" aria-labelledby="offre-titre">
+
+    <!-- Tous les projets : planches d'étude, du plan au lieu habité (etudes.js).
+         EN SUSPENS depuis le 5 décembre (illustrations générées, en deçà de la maison en temps réel) :
+         retirer « hidden » et rétablir le lien « Projets » du menu quand de vrais projets les remplaceront. -->
+    <section class="projets paper" id="projets" aria-labelledby="projets-titre" hidden>
       <header class="sec-head reveal">
-        <p class="kicker">L’offre</p>
-        <h2 id="offre-titre">Ce que nous ferons <em>pour votre projet.</em></h2>
-        <p class="sec-lede" data-p="offre">Trois formats, une seule maquette. Vous choisissez selon l’enjeu&nbsp;: convaincre, faire visiter, vendre.</p>
+        <p class="kicker">Tous les projets</p>
+        <h2 id="projets-titre">De l’appartement <em>au quartier.</em></h2>
+        <p class="sec-lede">La maison n’était qu’un exemple. Logements, musées, commerces, quartiers&nbsp;: chaque projet se construit sous vos yeux, du plan au lieu habité.</p>
+      </header>
+      <div class="etudes reveal">
+        <div class="etudes-onglets" role="tablist" aria-label="Exemples de projets">
+          <button type="button" role="tab" id="tab-immeuble" data-etude="immeuble" aria-controls="etude-texte" aria-selected="true">Immeuble</button>
+          <button type="button" role="tab" id="tab-musee" data-etude="musee" aria-controls="etude-texte" aria-selected="false" tabindex="-1">Musée</button>
+          <button type="button" role="tab" id="tab-commerce" data-etude="commerce" aria-controls="etude-texte" aria-selected="false" tabindex="-1">Commerce</button>
+          <button type="button" role="tab" id="tab-quartier" data-etude="quartier" aria-controls="etude-texte" aria-selected="false" tabindex="-1">Quartier</button>
+          <button type="button" role="tab" id="tab-communs" data-etude="communs" aria-controls="etude-texte" aria-selected="false" tabindex="-1">Espaces communs</button>
+          <button type="button" role="tab" id="tab-parc" data-etude="parc" aria-controls="etude-texte" aria-selected="false" tabindex="-1">Parc</button>
+        </div>
+        <figure class="etude">
+          <div class="etude-image" role="img" aria-label="Un immeuble, étage par étage">
+            <div class="etude-scene" aria-hidden="true">
+              <div class="etude-calque"></div>
+              <div class="etude-volet"><div class="etude-calque"></div></div>
+            </div>
+            <p class="etude-attente" aria-live="polite"></p>
+          </div>
+          <figcaption class="etude-pied">
+            <p class="etude-legende"><span class="etude-num">01 / 04</span><span class="etude-etape">Le plan d’étage</span></p>
+            <ol class="etude-pas">
+              <li><button type="button" data-pas="0" aria-label="1. Le plan d’étage"></button></li>
+              <li><button type="button" data-pas="1" aria-label="2. Les plateaux"></button></li>
+              <li><button type="button" data-pas="2" aria-label="3. Les loggias"></button></li>
+              <li><button type="button" data-pas="3" aria-label="4. La façade habitée"></button></li>
+            </ol>
+            <button type="button" class="etude-rejouer">Rejouer <span aria-hidden="true">↺</span></button>
+          </figcaption>
+        </figure>
+        <div class="etude-texte" id="etude-texte" role="tabpanel" aria-labelledby="tab-immeuble">
+          <h3>Un immeuble, étage par étage</h3>
+          <p>Depuis la rue, on lit le retrait de chaque terrasse et la profondeur des loggias. L’acquéreur choisit son étage, puis entre dans son logement.</p>
+          <dl>
+            <div><dt>Pour</dt><dd data-champ="pour">Promoteurs, bailleurs, architectes, agences</dd></div>
+            <div><dt>Formule conseillée</dt><dd data-champ="formule">Signature ou Immersion</dd></div>
+          </dl>
+          <a class="etude-lien" href="#offre" data-aller="#offre">Voir les formules <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <p class="etudes-note reveal">Études de démonstration. Votre projet est construit sur vos plans, à vos cotes, avec vos matériaux.</p>
+    </section>
+
+    <!-- Formules et budgets : trois formules sur la même maquette, plus le sur-mesure.
+         Montants affichés (data-prix="affiche") ; data-prix="masque" les remplace par un niveau de budget -->
+    <section class="offre paper" id="offre" data-prix="affiche" aria-labelledby="offre-titre">
+      <header class="sec-head reveal">
+        <p class="kicker">Formules et budgets</p>
+        <h2 id="offre-titre">Trois formules. <em>Aucun pari.</em></h2>
+        <p class="sec-lede">Chaque formule reprend la précédente. Vous voyez votre projet en 3D avant de vous engager, vous demandez autant de retours qu’il le faut, et vous ne réglez le solde qu’une fois satisfait.</p>
         <div class="qualif qualif-encre" role="group" aria-label="Vous êtes">
           <span>Vous êtes</span>
           <button type="button" data-profil-choix="architecte" aria-pressed="false">Architecte</button>
+          <button type="button" data-profil-choix="interieur" aria-pressed="false">Archi. d’intérieur</button>
           <button type="button" data-profil-choix="promoteur" aria-pressed="false">Promoteur</button>
+          <button type="button" data-profil-choix="agence" aria-pressed="false">Agence immobilière</button>
+          <button type="button" data-profil-choix="hotel" aria-pressed="false">Hôtel, commerce</button>
+          <button type="button" data-profil-choix="culture" aria-pressed="false">Culture, événement</button>
+          <button type="button" data-profil-choix="amenageur" aria-pressed="false">Aménageur</button>
+          <button type="button" data-profil-choix="particulier" aria-pressed="false">Particulier</button>
           <button type="button" data-profil-choix="constructeur" aria-pressed="false">Constructeur</button>
-          <button type="button" data-profil-choix="chef" aria-pressed="false">Chef de projet BTP</button>
+          <button type="button" data-profil-choix="btp" aria-pressed="false">Industrie, BTP</button>
         </div>
+        <p class="offre-reco" data-p="offre" aria-live="polite"></p>
       </header>
-      <ol class="gains reveal" aria-label="Ce que vos clients y gagnent">
-        <li><b>Comprendre</b><span>Un plan se déchiffre. Une maquette se comprend, même quand vous n’êtes pas là pour l’expliquer.</span></li>
-        <li><b>Se projeter</b><span>Ils marchent dans le séjour, voient la lumière, envoient le lien à leurs proches.</span></li>
-        <li><b>Décider</b><span>Les hésitations et les revirements arrivent avant le chantier, pas pendant.</span></li>
-      </ol>
+
+      <ul class="services reveal" aria-label="Ce que nous réalisons">
+        <li><h3>Modélisation 3D</h3><p>Bâtiments, quartiers, espaces communs, musées&nbsp;: intérieurs, extérieurs, façades et ambiances, à partir de vos plans.</p></li>
+        <li><h3>Visites interactives</h3><p>Navigation libre dans le navigateur, plans, vues à 360°, choix des lots et des typologies.</p></li>
+        <li><h3>Site et intégrations</h3><p>Formulaire qualifié, liaison à votre CRM, statistiques de visite, accès réservés, français et anglais.</p></li>
+        <li><h3>Accompagnement</h3><p>Un chef de projet dédié, des retours illimités, l’hébergement et la maintenance.</p></li>
+      </ul>
+
       <div class="formats">
-        <article class="format reveal" data-format="images">
-          <span class="badge">Recommandé pour vous</span>
-          <figure class="format-vue"><img src="/assets/v3/repli/facade.jpg" alt="La maison patio, façade sur l’eau&nbsp;: image extérieure de la démonstration" loading="lazy" width="960" height="600" /></figure>
-          <p class="format-k">Format 01</p>
-          <h3>Les images</h3>
-          <p class="format-d">Rendus 3D photoréalistes, extérieurs et intérieurs.</p>
-          <ul><li>3 à 10 vues en 4K</li><li>Deux séries de retouches incluses</li><li>Formats impression et web</li></ul>
-          <dl><div><dt>Délai indicatif</dt><dd>1 à 2 semaines</dd></div><div><dt>Idéal pour</dt><dd>Permis, concours, plaquette, annonce</dd></div></dl>
-          <a class="format-cta" href="#contact" data-aller="#contact" data-format="Les images">Choisir ce format <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="format reveal" data-format="visite">
+        <article class="format reveal" data-offre="essentiel">
           <span class="badge">Recommandé pour vous</span>
           <figure class="format-vue"><img src="/assets/v3/repli/visite.jpg" alt="La galerie et le patio, vus pendant la visite libre de la démonstration" loading="lazy" width="960" height="600" /></figure>
-          <p class="format-k">Format 02</p>
-          <h3>La visite</h3>
-          <p class="format-d">Une visite 3D libre, ouverte depuis un simple lien.</p>
-          <ul><li>Toute la maison, pièce par pièce</li><li>Surfaces et finitions consultables</li><li>Un lien à envoyer, un QR code à imprimer</li></ul>
-          <dl><div><dt>Délai indicatif</dt><dd>2 à 3 semaines</dd></div><div><dt>Idéal pour</dt><dd>Rendez-vous client, vente sur plan, validation</dd></div></dl>
-          <a class="format-cta" href="#contact" data-aller="#contact" data-format="La visite">Choisir ce format <span aria-hidden="true">→</span></a>
+          <p class="format-k">Essentiel</p>
+          <h3>Un lieu à visiter</h3>
+          <p class="format-d">Un appartement, une boutique, une maison&nbsp;: en 3D, visitable d’un simple lien.</p>
+          <p class="prix"><span class="prix-montant"><span>à partir de</span> <b>2&nbsp;500&nbsp;€</b> <small>HT</small></span><span class="prix-niveau">Budget modéré</span><i class="budget" data-niveau="1" aria-hidden="true"><s></s><s></s><s></s></i></p>
+          <ul><li>Maquette 3D fidèle, intérieur ou extérieur</li><li>Visite libre sur téléphone et ordinateur</li><li>4 images 4K, cadrages choisis ensemble</li><li>Lien à partager, QR code, hébergement un an</li></ul>
+          <dl><div><dt>Délai indicatif</dt><dd>2 à 3 semaines</dd></div><div><dt>Pour</dt><dd>Architectes d’intérieur, agences, particuliers, petits commerces</dd></div></dl>
+          <a class="format-cta" href="#contact" data-aller="#contact" data-format="Essentiel">Choisir Essentiel <span aria-hidden="true">→</span></a>
         </article>
-        <article class="format reveal" data-format="experience">
+        <article class="format reveal" data-offre="signature">
           <span class="badge">Recommandé pour vous</span>
-          <figure class="format-vue"><img src="/assets/v3/repli/matiere.jpg" alt="La maquette ouverte, entre maquette blanche et rendu final" loading="lazy" width="960" height="600" /></figure>
-          <p class="format-k">Format 03</p>
-          <h3>L’expérience</h3>
-          <p class="format-d">Un site immersif à votre nom, comme celui-ci.</p>
-          <ul><li>Film, plan, matière et visite</li><li>Lots, plan masse et finitions au choix (programmes)</li><li>Demandes de contact qualifiées</li><li>Mise en ligne et suivi</li></ul>
-          <dl><div><dt>Délai indicatif</dt><dd>4 à 6 semaines</dd></div><div><dt>Idéal pour</dt><dd>Lancement commercial, concours, image d’une agence</dd></div></dl>
-          <a class="format-cta" href="#contact" data-aller="#contact" data-format="L’expérience">Choisir ce format <span aria-hidden="true">→</span></a>
+          <figure class="format-vue"><img src="/assets/v3/repli/facade.jpg" alt="La maison patio, façade sur l’eau&nbsp;: image extérieure de la démonstration" loading="lazy" width="960" height="600" /></figure>
+          <p class="format-k">Signature</p>
+          <h3>Le projet complet</h3>
+          <p class="format-d">Le bâtiment dedans comme dehors, ses façades et ses ambiances, avec tous les outils de visite.</p>
+          <p class="prix"><span class="prix-montant"><span>à partir de</span> <b>5&nbsp;000&nbsp;€</b> <small>HT</small></span><span class="prix-niveau">Budget intermédiaire</span><i class="budget" data-niveau="2" aria-hidden="true"><s></s><s></s><s></s></i></p>
+          <ul><li>Tout Essentiel, sur le bâtiment entier</li><li>Façades, abords, ambiances de jour et de soir</li><li>Plans, vue maquette, soleil, mesures, finitions à comparer</li><li>8 images 4K, version anglaise, statistiques de visite</li></ul>
+          <dl><div><dt>Délai indicatif</dt><dd>3 à 5 semaines</dd></div><div><dt>Pour</dt><dd>Architectes, agences, hôtels, restaurants, commerces, petites promotions</dd></div></dl>
+          <a class="format-cta" href="#contact" data-aller="#contact" data-format="Signature">Choisir Signature <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="format reveal" data-offre="immersion">
+          <span class="badge">Recommandé pour vous</span>
+          <figure class="format-vue"><img src="/assets/v3/repli/matiere.jpg" alt="La maquette de la démonstration, entre maquette blanche et rendu final" loading="lazy" width="960" height="600" /></figure>
+          <p class="format-k">Immersion</p>
+          <h3>Le site de votre programme</h3>
+          <p class="format-d">Un site comme celui-ci, à votre nom, pour vendre ou faire comprendre une opération.</p>
+          <p class="prix"><span class="prix-montant"><span>à partir de</span> <b>20&nbsp;000&nbsp;€</b> <small>HT</small></span><span class="prix-niveau">Budget élevé</span><i class="budget" data-niveau="3" aria-hidden="true"><s></s><s></s><s></s></i></p>
+          <ul><li>Tout Signature, réuni dans un site dédié</li><li>Plusieurs bâtiments, un quartier, ses espaces communs</li><li>Choix des lots, typologies configurables, vues à 360°</li><li>Formulaire relié à votre CRM, accès réservés par rôle</li><li>Hébergement, maintenance, chef de projet dédié</li></ul>
+          <dl><div><dt>Délai indicatif</dt><dd>6 à 10 semaines</dd></div><div><dt>Pour</dt><dd>Promoteurs, aménageurs, grands équipements, opérations complexes</dd></div></dl>
+          <a class="format-cta" href="#contact" data-aller="#contact" data-format="Immersion">Choisir Immersion <span aria-hidden="true">→</span></a>
         </article>
       </div>
-      <ul class="garanties reveal" aria-label="Ce qui écarte le risque">
-        <li><b>Vous validez avant d’aller plus loin.</b> Premières vues soumises à votre accord, deux séries de retouches incluses.</li>
-        <li><b>Vos plans restent confidentiels.</b> Accord de confidentialité signé sur simple demande.</li>
-        <li><b>Le projet change&nbsp;?</b> La maquette suit, et toutes les vues avec elle.</li>
-      </ul>
-      <p class="offre-voir reveal">Pas encore convaincu&nbsp;? <a href="#film" data-aller="0.7">Refaites la visite</a> ou <button type="button" class="lien" data-libre>explorez la maison librement</button>.</p>
+
+      <aside class="surmesure reveal" data-offre="surmesure" aria-labelledby="surmesure-titre">
+        <span class="badge">Recommandé pour vous</span>
+        <div class="surmesure-tete">
+          <p class="format-k">Sur mesure</p>
+          <h3 id="surmesure-titre">Votre budget, <em>votre périmètre.</em></h3>
+        </div>
+        <p>Musée, site industriel, événement, plusieurs programmes, ou simplement un budget à tenir&nbsp;: dites-nous ce que vous voulez investir, nous vous disons ce qu’il permet. Sans engagement.</p>
+        <a class="btn btn-dark" href="#contact" data-aller="#contact" data-format="Sur mesure">Parler de votre budget <span aria-hidden="true">→</span></a>
+      </aside>
+      <p class="offre-note reveal"><span class="note-masque">Chaque projet est chiffré sur mesure&nbsp;: surface, nombre de vues, délai. Proposition sous 48&nbsp;h, sans engagement.</span><span class="note-affiche">Tarifs hors taxes, ajustés à la surface, au nombre de vues et aux fonctions. Chaque projet reçoit sa proposition chiffrée sous 48&nbsp;h, sans engagement.</span></p>
+
+      <div class="garanties-bloc reveal">
+        <div class="garanties-tete">
+          <p class="kicker">Nos garanties</p>
+          <h3>Satisfait, <em>ou satisfait.</em></h3>
+        </div>
+        <ul class="garanties">
+          <li><b>Un prototype avant de vous engager.</b> Votre projet en 3D, sur vos plans, avant tout engagement sur la suite.</li>
+          <li><b>Des retours illimités.</b> Nous ajustons jusqu’à ce que vous validiez, dans le périmètre convenu ensemble.</li>
+          <li><b>Le solde à la validation.</b> Vous ne le réglez qu’une fois le résultat validé.</li>
+          <li><b>Un délai écrit, et tenu.</b> La date de livraison figure dans la proposition.</li>
+          <li><b>Fluide partout.</b> Testé sur téléphones et ordinateurs, récents comme anciens, avant chaque livraison. Rien à installer.</li>
+          <li><b>Vos plans restent confidentiels.</b> Ils ne servent qu’à votre projet&nbsp;; accord signé sur simple demande.</li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Méthode : trois étapes, ce qu'il nous faut, les objections -->
+    <!-- Méthode : quatre étapes et les questions qui reviennent -->
     <section class="methode paper" id="methode" aria-labelledby="methode-titre">
       <header class="sec-head reveal">
         <p class="kicker">Méthode</p>
         <h2 id="methode-titre">Simple pour vous. <em>Exigeant pour nous.</em></h2>
-        <p class="sec-lede">Trois étapes, et vous gardez la main à chacune.</p>
       </header>
       <ol class="etapes reveal">
-        <li><b>01 · Jour 0</b><h3>Vous envoyez vos plans</h3><p>DWG, PDF, Revit, SketchUp… même un croquis coté. Proposition chiffrée sous 48 h.</p></li>
-        <li><b>02 · Semaine 1</b><h3>Nous construisons, vous validez</h3><p>Volumes, cadrages et matériaux, choisis ensemble. Deux séries de retouches incluses.</p></li>
-        <li><b>03 · Livraison</b><h3>Vous présentez</h3><p>Images prêtes à imprimer, lien de visite à envoyer, site prêt à mettre en ligne.</p></li>
+        <li><b>01 · Jour 0</b><h3>Vous envoyez vos plans</h3><p>DWG, PDF, Revit, ArchiCAD, SketchUp, ou un croquis coté. Proposition chiffrée sous 48&nbsp;h.</p></li>
+        <li><b>02 · Semaine 1</b><h3>Vous voyez le prototype</h3><p>Votre projet en 3D, avant de vous engager sur la suite.</p></li>
+        <li><b>03 · Ensuite</b><h3>Vous ajustez</h3><p>Volumes, matériaux, cadrages&nbsp;: autant de retours qu’il le faut.</p></li>
+        <li><b>04 · Livraison</b><h3>Vous validez, vous présentez</h3><p>Le solde est réglé à la validation. Images, lien de visite, site en ligne.</p></li>
       </ol>
-      <div class="methode-bas">
-        <div class="besoin reveal">
-          <h3>Ce qu’il nous faut</h3>
-          <p>Vos plans (DWG, DXF, PDF) ou votre maquette (Revit, ArchiCAD, SketchUp, Rhino, IFC), et vos références de matériaux. C’est tout.</p>
-        </div>
-        <div class="faq reveal">
-          <h3>Questions fréquentes</h3>
-          <details><summary>Faut-il une maquette 3D existante&nbsp;?</summary><p>Non. Des plans et des coupes suffisent. Si une maquette existe, nous la reprenons pour gagner du temps.</p></details>
-          <details><summary>Et si le projet évolue en cours de route&nbsp;?</summary><p>La maquette est mise à jour et toutes les vues suivent&nbsp;: images, visite et site restent cohérents entre eux. Rien n’est à réimprimer ni à refaire de zéro.</p></details>
-          <details><summary>Ça fonctionne sur un téléphone, en 4G&nbsp;?</summary><p>Oui, c’est conçu pour. L’expérience s’adapte à chaque appareil, du téléphone au vieil ordinateur de bureau, sans application à installer. Sur téléphone, cette maison se charge en moins de 4 Mo&nbsp;; sans 3D possible, une version en images prend le relais.</p></details>
-          <details><summary>Peut-on l’utiliser dans nos annonces et nos rendez-vous&nbsp;?</summary><p>Oui&nbsp;: un lien à envoyer, un QR code sur la plaquette ou le panneau de chantier, une tablette en rendez-vous, ou une intégration dans votre site.</p></details>
-          <details><summary>Nos plans restent-ils confidentiels&nbsp;?</summary><p>Oui. Vos fichiers ne servent qu’à votre projet, et nous signons un accord de confidentialité si vous le souhaitez.</p></details>
-          <details><summary>Combien ça coûte&nbsp;?</summary><p>Cela dépend du projet et du format. Envoyez-nous l’essentiel&nbsp;: vous recevez une proposition chiffrée sous 48 h, sans engagement.</p></details>
-        </div>
+      <div class="faq reveal">
+        <details><summary>Faut-il une maquette 3D existante&nbsp;?</summary><p>Non. Des plans et des coupes suffisent. Si une maquette existe (Revit, ArchiCAD, SketchUp, IFC), nous la reprenons pour gagner du temps.</p></details>
+        <details><summary>Ça fonctionne sur téléphone, en 4G&nbsp;?</summary><p>Oui, c’est conçu pour. Rien à installer&nbsp;: la visite s’adapte à chaque appareil, et cette maison se charge en moins de 4&nbsp;Mo sur téléphone.</p></details>
+        <details><summary>Combien de retours puis-je demander&nbsp;?</summary><p>Autant qu’il en faut pour valider, dans le périmètre de la proposition&nbsp;: surface, nombre de vues, fonctions. Si le projet lui-même change, l’ajout est chiffré à part, toujours avant d’être fait.</p></details>
+        <details><summary>Comment se passe le paiement&nbsp;?</summary><p>Un acompte au démarrage, le solde à la validation. Vous voyez le prototype de votre projet avant de vous engager sur la suite.</p></details>
+        <details><summary>Et si le projet évolue en cours de route&nbsp;?</summary><p>La maquette est mise à jour et toutes les vues suivent&nbsp;: images, visite et site restent cohérents.</p></details>
+        <details><summary>Nos plans restent-ils confidentiels&nbsp;?</summary><p>Oui. Vos fichiers ne servent qu’à votre projet, et nous signons un accord de confidentialité si vous le souhaitez.</p></details>
       </div>
     </section>
 
-    <!-- Contact : qualification assumée, brief court -->
+    <!-- Contact : brief court -->
     <section class="contact" id="contact" aria-labelledby="contact-titre">
       <div class="contact-inner">
         <div class="contact-main">
-        <p class="kicker">Votre projet</p>
-        <h2 id="contact-titre">Nous ne prenons que quelques projets à la fois. <em>Ceux qui méritent d’être ressentis.</em></h2>
-        <p class="contact-lede">Envoyez-nous l’essentiel&nbsp;: vous recevez une proposition chiffrée sous 48 h, sans engagement.</p>
-        <form class="brief" id="brief">
-          <label class="field">Vous êtes
-            <select name="profil"><option value="">—</option><option>Architecte</option><option>Promoteur</option><option>Constructeur</option><option>Chef de projet BTP</option><option>Autre</option></select>
-          </label>
-          <label class="field">Format souhaité
-            <select name="format"><option>Je ne sais pas encore</option><option>Les images</option><option>La visite</option><option>L’expérience</option></select>
-          </label>
-          <label class="field">Projet
-            <select name="type"><option>Maison individuelle</option><option>Logements collectifs</option><option>Équipement, tertiaire</option><option>Rénovation, extension</option><option>Autre</option></select>
-          </label>
-          <label class="field">Stade
-            <select name="stade"><option>Esquisse</option><option>Permis de construire</option><option>Concours</option><option>Commercialisation</option><option>Chantier</option></select>
-          </label>
-          <label class="field field-large">Le projet en quelques mots
-            <textarea name="projet" rows="3" required placeholder="Maison de 160 m² en cours de permis, rendez-vous client fin mars…"></textarea>
-          </label>
-          <label class="field">Échéance
-            <input name="echeance" type="text" placeholder="Fin mars, concours le 12 mai…" />
-          </label>
-          <label class="field">E-mail
-            <input name="email" type="email" required placeholder="vous@agence.fr" autocomplete="email" />
-          </label>
-          <div class="brief-bas">
-            <button class="btn btn-light" type="submit">Recevoir ma proposition sous 48 h <span aria-hidden="true">↗</span></button>
-            <small>Démonstration locale&nbsp;: le brief est préparé sur votre appareil, rien n’est envoyé.</small>
-          </div>
-        </form>
-        <p class="brief-ok" id="brief-ok" hidden>Merci. Votre brief est prêt (fichier «&nbsp;brief-projet.txt&nbsp;»). Sur le site en ligne, il nous parviendrait directement.</p>
+          <p class="kicker">Votre projet</p>
+          <h2 id="contact-titre">Parlons de <em>votre projet.</em></h2>
+          <p class="contact-lede">Nous ne prenons que quelques projets à la fois. Envoyez l’essentiel&nbsp;: proposition chiffrée sous 48&nbsp;h, sans engagement.</p>
+          <form class="brief" id="brief">
+            <label class="field">Vous êtes
+              <select name="profil"><option value="">—</option><option>Architecte</option><option>Architecte d’intérieur</option><option>Promoteur</option><option>Agence immobilière</option><option>Hôtel, restaurant, commerce</option><option>Musée, culture, événement</option><option>Aménageur, collectivité</option><option>Particulier, location saisonnière</option><option>Constructeur</option><option>Industrie, BTP</option><option>Autre</option></select>
+            </label>
+            <label class="field">Formule
+              <select name="format"><option>Je ne sais pas encore</option><option>Essentiel</option><option>Signature</option><option>Immersion</option><option>Sur mesure</option></select>
+            </label>
+            <label class="field">Budget envisagé
+              <select name="budget"><option>À définir ensemble</option><option>2 500 à 5 000 €</option><option>5 000 à 20 000 €</option><option>Plus de 20 000 €</option></select>
+            </label>
+            <label class="field">Stade
+              <select name="stade"><option>Esquisse</option><option>Permis de construire</option><option>Concours</option><option>Commercialisation</option><option>Chantier</option><option>Lieu existant</option></select>
+            </label>
+            <label class="field field-large">Le projet en quelques mots
+              <textarea name="projet" rows="3" required placeholder="Immeuble de 24 logements, lancement commercial en mars…"></textarea>
+            </label>
+            <label class="field">Échéance
+              <input name="echeance" type="text" placeholder="Fin mars, concours le 12 mai…" />
+            </label>
+            <label class="field">E-mail
+              <input name="email" type="email" required placeholder="vous@agence.fr" autocomplete="email" />
+            </label>
+            <div class="brief-bas">
+              <button class="btn btn-light" type="submit">Recevoir ma proposition <span aria-hidden="true">↗</span></button>
+              <small>Démonstration locale&nbsp;: le brief est préparé sur votre appareil, rien n’est envoyé.</small>
+            </div>
+          </form>
+          <p class="brief-ok" id="brief-ok" hidden>Merci. Votre brief est prêt (fichier «&nbsp;brief-projet.txt&nbsp;»). Sur le site en ligne, il nous parviendrait directement.</p>
         </div>
         <aside class="contact-suite" aria-labelledby="suite-titre">
           <p class="kicker" id="suite-titre">Après votre envoi</p>
           <ol>
-            <li><b>Nous lisons votre projet</b><span>Plans, enjeu, échéance&nbsp;: nous revenons vers vous avec des questions précises, pas un formulaire de plus.</span></li>
-            <li><b>Vous recevez une proposition</b><span>Format conseillé, nombre de vues, délai et prix, sous 48&nbsp;h.</span></li>
+            <li><b>Nous lisons votre projet</b><span>Et revenons vers vous avec des questions précises.</span></li>
+            <li><b>Vous recevez une proposition</b><span>Formule, contenu, délai et prix, sous 48&nbsp;h.</span></li>
             <li><b>Vous décidez</b><span>Si elle vous convient, nous démarrons. Sinon, vous ne nous devez rien.</span></li>
           </ol>
         </aside>
@@ -302,18 +343,66 @@
     </section>
   </main>
 
-  <!-- Visite libre (ouverte depuis la fin du film, l'offre, ou un lien partagé) -->
+  <!-- Visite libre : marche dans la maquette, vue maquette, outils (ouverte depuis la fin du film, l'offre, ou un lien partagé) -->
   <div class="libre" id="libre" hidden>
     <div class="libre-surface" id="libre-surface"></div>
-    <div class="libre-spots" id="libre-spots"></div>
+    <div class="libre-etiquettes" id="libre-etiquettes" aria-hidden="true"></div>
     <div class="libre-haut"><p class="kicker">Visite libre</p><p class="libre-titre" id="libre-titre">La galerie</p><p class="libre-info" id="libre-info"></p></div>
-    <button class="libre-fermer" type="button" data-libre-fermer>Reprendre le récit <span aria-hidden="true">✕</span></button>
-    <figure class="libre-carte" id="libre-carte" aria-label="Plan de situation"></figure>
-    <p class="libre-aide" id="libre-aide"><span class="drag-icon" aria-hidden="true"></span>Glissez pour regarder · touchez un repère ou le sol pour avancer</p>
-    <div class="libre-actions">
-      <button class="libre-btn" type="button" id="libre-partager">Partager cette vue <span aria-hidden="true">↗</span></button>
-      <a class="libre-btn libre-btn-plein" href="#offre" data-aller="#offre">Cette visite, pour votre projet <span aria-hidden="true">→</span></a>
+    <div class="libre-coin">
+      <button class="libre-rond" type="button" id="libre-partager" aria-label="Partager cette vue" title="Partager cette vue"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V3.5M7.8 7.6 12 3.4l4.2 4.2"/><path d="M5 12.5v6.3A1.7 1.7 0 0 0 6.7 20.5h10.6a1.7 1.7 0 0 0 1.7-1.7v-6.3"/></svg></button>
+      <button class="libre-fermer" type="button" data-libre-fermer>Reprendre le récit <span aria-hidden="true">✕</span></button>
     </div>
+    <figure class="libre-carte" id="libre-carte" aria-label="Plan de situation"></figure>
+    <p class="libre-aide" id="libre-aide"><span class="drag-icon" aria-hidden="true"></span><span>Glissez pour regarder · touchez le sol pour avancer</span></p>
+
+    <div class="libre-panneau" id="libre-panneau" hidden>
+      <section data-panneau="soleil" aria-labelledby="pn-soleil" hidden>
+        <header><h2 id="pn-soleil">Lumière du jour</h2><button class="pn-fermer" type="button" aria-label="Fermer le panneau">✕</button></header>
+        <div class="sol-ligne">
+          <p><output class="sol-heure" id="sol-heure" for="sol-curseur">10 h 38</output><span class="sol-date" id="sol-date"></span></p>
+          <button class="sol-jouer" type="button" id="sol-jouer" aria-pressed="false"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path class="i-jouer" d="M8 5.5v13l10.5-6.5Z"/><path class="i-pause" d="M7 5.5h3.6v13H7zM13.4 5.5H17v13h-3.6z"/></svg><span>La journée</span></button>
+        </div>
+        <input class="sol-curseur" id="sol-curseur" type="range" min="6" max="18" step="0.0166" value="10.64" aria-label="Heure solaire">
+        <div class="sol-bornes"><span id="sol-lever"></span><span id="sol-ou"></span><span id="sol-coucher"></span></div>
+        <div class="sol-saisons" role="group" aria-label="Date">
+          <button type="button" data-jour="film" aria-pressed="true">Le film</button>
+          <button type="button" data-jour="355" aria-pressed="false">21 déc.</button>
+          <button type="button" data-jour="80" aria-pressed="false">21 mars</button>
+          <button type="button" data-jour="172" aria-pressed="false">21 juin</button>
+        </div>
+        <p class="pn-note">Heure solaire, latitude 43,5° N. Ombres, rebonds et ciel suivent le soleil.</p>
+      </section>
+      <section data-panneau="murs" aria-labelledby="pn-murs" hidden>
+        <header><h2 id="pn-murs">Finitions</h2><button class="pn-fermer" type="button" aria-label="Fermer le panneau">✕</button></header>
+        <h3 class="pn-sous">Murs intérieurs</h3>
+        <div class="murs-nuancier" id="murs-nuancier" role="group" aria-label="Peinture des murs intérieurs"></div>
+        <h3 class="pn-sous">Sol des pièces</h3>
+        <div class="murs-nuancier" id="sol-nuancier" role="group" aria-label="Revêtement du sol intérieur"></div>
+        <p class="pn-note">La lumière reste celle de la maison : seules les teintes de la lumière renvoyée par les murs ne suivent pas.</p>
+      </section>
+      <section data-panneau="mesure" aria-labelledby="pn-mesure" hidden>
+        <header><h2 id="pn-mesure">Mesurer</h2><button class="pn-fermer" type="button" aria-label="Fermer le panneau">✕</button></header>
+        <p class="pn-texte">Touchez un mur&nbsp;: la cote jusqu’au mur d’en face. Le sol&nbsp;: la hauteur sous plafond. Un meuble&nbsp;: l’espace libre devant lui.</p>
+        <button class="libre-btn libre-btn-clair" type="button" id="mesure-effacer" hidden>Effacer les cotes</button>
+      </section>
+      <section data-panneau="acces" aria-labelledby="pn-acces" hidden>
+        <header><h2 id="pn-acces">Accessibilité en fauteuil</h2><button class="pn-fermer" type="button" aria-label="Fermer le panneau">✕</button></header>
+        <label class="pn-bascule"><input type="checkbox" id="acces-mode"><span>Se déplacer en fauteuil <small>regard à 1,20&nbsp;m</small></span></label>
+        <p class="acces-legende"><span><i class="lg-ok"></i>accessible en fauteuil</span><span><i class="lg-pied"></i>à pied seulement</span><span><i class="lg-rond"></i>giration Ø&nbsp;1,50&nbsp;m</span></p>
+        <ul class="acces-liste" id="acces-liste"></ul>
+        <p class="pn-note">Lecture indicative de la maquette&nbsp;: passage utile de 0,83&nbsp;m, ressauts de 2&nbsp;cm au plus, cercle de giration de 1,50&nbsp;m. Ne remplace pas un diagnostic d’accessibilité.</p>
+      </section>
+    </div>
+
+    <nav class="libre-outils" aria-label="Outils de la visite">
+      <button type="button" data-outil="vue" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20.5 7.6v8.8L12 21l-8.5-4.6V7.6Z"/><path d="M12 12l8.5-4.4M12 12v9M12 12 3.5 7.6"/></svg><span>Maquette</span></button>
+      <button type="button" data-outil="soleil" aria-expanded="false" aria-controls="libre-panneau"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><span>Lumière</span></button>
+      <button type="button" data-outil="meubles" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 11V8.5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3V11"/><path d="M3.5 12.5a2 2 0 0 1 4 0V14h9v-1.5a2 2 0 0 1 4 0V18h-17Z"/><path d="M6 18v2M18 18v2"/></svg><span>Mobilier</span></button>
+      <button type="button" data-outil="murs" aria-expanded="false" aria-controls="libre-panneau"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="13" height="5" rx="1.4"/><path d="M16.5 6h2.8a1.2 1.2 0 0 1 1.2 1.2v3.3a1.2 1.2 0 0 1-1.2 1.2H11v2.8"/><rect x="9.6" y="14.5" width="2.8" height="6.5" rx="1"/></svg><span>Finitions</span></button>
+      <button type="button" data-outil="mesure" aria-expanded="false" aria-controls="libre-panneau"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 16.6 16.6 3.2l4.2 4.2L7.4 20.8Z"/><path d="M7.1 12.7l1.9 1.9M10 9.8l1.3 1.3M12.9 6.9l1.9 1.9"/></svg><span>Mesurer</span></button>
+      <button type="button" data-outil="acces" aria-expanded="false" aria-controls="libre-panneau"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="4.2" r="1.7"/><path d="M10.5 7.2v6h5.2l2.6 5.3"/><path d="M10.5 9.8h4.6"/><path d="M7.6 10.9a5.4 5.4 0 1 0 7.6 6.2"/></svg><span>Fauteuil</span></button>
+    </nav>
+    <a class="libre-btn libre-btn-plein libre-cta" href="#offre" data-aller="#offre">Cette visite, pour votre projet <span aria-hidden="true">→</span></a>
     <p class="libre-toast" id="libre-toast" role="status" aria-live="polite"></p>
   </div>
 

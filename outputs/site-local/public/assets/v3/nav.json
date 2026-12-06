@@ -1,0 +1,14 @@
+{
+ "x0": -10.6,
+ "z0": -8.6,
+ "pas": 0.05,
+ "nx": 424,
+ "nz": 444,
+ "vide": "nav_vide.png (sans mobilier)",
+ "codes": {
+  "vide": 0,
+  "sol": "1..150 : y = (v - 101) / 100",
+  "obstacle": "151..250 : dessus = (v - 150) * 0.03 au-dessus du sol",
+  "vitrage": 251
+ }
+}
